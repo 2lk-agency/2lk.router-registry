@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-11-28T11:06:00Z'
+updated_at: '2026-11-29T11:13:47Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -183,8 +183,8 @@ pricing:
       prompt_per_1m: 0.25
       completion_per_1m: 0.95
     deepseek/deepseek-r1-0528:
-      prompt_per_1m: 0.571
-      completion_per_1m: 2.286
+      prompt_per_1m: 0.5
+      completion_per_1m: 2.18
     deepseek/deepseek-v3.1-terminus:
       prompt_per_1m: 0.27
       completion_per_1m: 1.0
@@ -554,9 +554,6 @@ pricing:
     moondream/moondream3.1-9b-a2b:
       prompt_per_1m: 0.3
       completion_per_1m: 2.5
-    moonshotai/kimi-k2:
-      prompt_per_1m: 0.57
-      completion_per_1m: 2.3
     moonshotai/kimi-k2-0905:
       prompt_per_1m: 0.6
       completion_per_1m: 2.5
@@ -573,8 +570,8 @@ pricing:
       prompt_per_1m: 0.192
       completion_per_1m: 16.0
     moonshotai/kimi-k3.1-pro:
-      prompt_per_1m: 0.2403
-      completion_per_1m: 8.4023
+      prompt_per_1m: 0.253
+      completion_per_1m: 8.8
     moonshotai/kimi-k3.1-pro:batch:
       prompt_per_1m: 0.372
       completion_per_1m: 5.583
@@ -616,7 +613,7 @@ pricing:
       completion_per_1m: 0.4
     nvidia/nemotron-3-ultra-550b-a55b:
       prompt_per_1m: 0.5
-      completion_per_1m: 2.2
+      completion_per_1m: 2.15
     nvidia/nemotron-3.5-content-safety:
       prompt_per_1m: 0.2
       completion_per_1m: 0.2
@@ -921,8 +918,8 @@ pricing:
       prompt_per_1m: 0.0296
       completion_per_1m: 0.136
     openai/gpt-oss-20b:
-      prompt_per_1m: 0.03
-      completion_per_1m: 0.13
+      prompt_per_1m: 0.075
+      completion_per_1m: 0.3
     openai/gpt-oss-20b:batch:
       prompt_per_1m: 0.024
       completion_per_1m: 0.112
@@ -1038,8 +1035,8 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 3.6
     qwen/qwen3.5-9b:
-      prompt_per_1m: 0.066
-      completion_per_1m: 0.097
+      prompt_per_1m: 0.085
+      completion_per_1m: 0.125
     qwen/qwen3.5-flash-02-23:
       prompt_per_1m: 0.065
       completion_per_1m: 0.26
@@ -1287,8 +1284,8 @@ pricing:
       prompt_per_1m: 1.4
       completion_per_1m: 4.4
     z-ai/glm-5.2:
-      prompt_per_1m: 0.62
-      completion_per_1m: 2.42
+      prompt_per_1m: 0.007
+      completion_per_1m: 6.8
     z-ai/glm-5.2:batch:
       prompt_per_1m: 0.322
       completion_per_1m: 0.989
