@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-11-29T11:13:47Z'
+updated_at: '2026-11-30T12:37:47Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -207,7 +207,7 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.89
+      prompt_per_1m: 0.888188
       completion_per_1m: 1.5069
     deepseek/deepseek-v4-pro-0813:
       prompt_per_1m: 0.0999
@@ -360,8 +360,8 @@ pricing:
       prompt_per_1m: 0.04
       completion_per_1m: 0.05
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.0675
-      completion_per_1m: 0.225
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.3
     google/gemma-4-31b-it:
       prompt_per_1m: 0.2
       completion_per_1m: 0.4
@@ -377,9 +377,6 @@ pricing:
     inclusionai/ling-3.0-flash-vl:
       prompt_per_1m: 0.06
       completion_per_1m: 0.18
-    inclusionai/ling-3.0-tiny:
-      prompt_per_1m: 0.015
-      completion_per_1m: 0.045
     inclusionai/ling-3.1-flash:
       prompt_per_1m: 0.075
       completion_per_1m: 0.225
@@ -614,11 +611,8 @@ pricing:
     nvidia/nemotron-3-ultra-550b-a55b:
       prompt_per_1m: 0.5
       completion_per_1m: 2.15
-    nvidia/nemotron-3.5-content-safety:
-      prompt_per_1m: 0.2
-      completion_per_1m: 0.2
     nvidia/nemotron-3.5-lightning:
-      prompt_per_1m: 0.05
+      prompt_per_1m: 0.07
       completion_per_1m: 0.2
     nvidia/nemotron-3.5-super-vl:
       prompt_per_1m: 0.15
@@ -1269,8 +1263,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 0.9
     z-ai/glm-4.7:
-      prompt_per_1m: 0.6
-      completion_per_1m: 2.2
+      prompt_per_1m: 0.4
+      completion_per_1m: 1.75
     z-ai/glm-4.7-flash:
       prompt_per_1m: 0.0605
       completion_per_1m: 0.4
@@ -1286,15 +1280,12 @@ pricing:
     z-ai/glm-5.2:
       prompt_per_1m: 0.007
       completion_per_1m: 6.8
-    z-ai/glm-5.2:batch:
-      prompt_per_1m: 0.322
-      completion_per_1m: 0.989
     z-ai/glm-5.3:
       prompt_per_1m: 0.0699
       completion_per_1m: 1.4
     z-ai/glm-5.3-flash:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.0356
+      completion_per_1m: 0.0815
     z-ai/glm-5.3-flash:batch:
       prompt_per_1m: 0.023
       completion_per_1m: 0.068
@@ -1332,8 +1323,8 @@ pricing:
       prompt_per_1m: 0.0999
       completion_per_1m: 5.0
     ~deepseek/deepseek-v4-flash-latest:
-      prompt_per_1m: 0.04532
-      completion_per_1m: 0.13596
+      prompt_per_1m: 0.0456
+      completion_per_1m: 0.27
     ~google/gemini-flash-latest:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
@@ -1365,8 +1356,8 @@ pricing:
       prompt_per_1m: 0.0356
       completion_per_1m: 0.0815
     ~z-ai/glm-latest:
-      prompt_per_1m: 0.0699
-      completion_per_1m: 1.4
+      prompt_per_1m: 0.0698
+      completion_per_1m: 1.32
 providers:
 - id: groq
   name: Groq Cloud
