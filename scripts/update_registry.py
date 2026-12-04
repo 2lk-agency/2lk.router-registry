@@ -21,6 +21,16 @@ BASE_FILE = ROOT / "providers.base.yaml"
 OUT_FILE = ROOT / "registry.yaml"
 
 OPENROUTER_MODELS_URL = "https://openrouter.ai/api/v1/models"
+VENICE_MODELS_URL = "https://api.venice.ai/api/v1/models?type=all"
+VENICE_SUPPORTED_TYPES = {"text", "image", "embedding", "asr", "tts"}
+VENICE_UNCENSORED_TOKENS = (
+    "uncensored",
+    "abliterated",
+    "heretic",
+    "dolphin",
+    "lustify",
+    "magnum",
+)
 TIMEOUT_SECONDS = 15
 MIN_PRICED_MODELS = 50
 MAX_OPENROUTER_FREE_MODELS = 40
@@ -117,15 +127,26 @@ def fetch_openrouter() -> tuple[dict[str, dict[str, float]], list[str]]:
                 c_tok = float(pricing.get("completion", "-1"))
             except (TypeError, ValueError):
                 p_tok, c_tok = -1.0, -1.0
+            try:
+                img_raw = pricing.get("image")
+                img_usd = float(img_raw) if img_raw not in (None, "", "null") else 0.0
+            except (TypeError, ValueError):
+                img_usd = 0.0
 
-            if p_tok >= 0 and c_tok >= 0 and not (is_free and p_tok == 0 and c_tok == 0):
-                p_1m = round(p_tok * 1_000_000.0, 6)
-                c_1m = round(c_tok * 1_000_000.0, 6)
-                if p_1m > 0 or c_1m > 0:
-                    prices[norm] = {
+            per_image = round(img_usd, 6) if img_usd > 0 else 0.0
+            if (p_tok >= 0 and c_tok >= 0) or per_image > 0:
+                p_1m = round(p_tok * 1_000_000.0, 6) if p_tok > 0 else 0.0
+                c_1m = round(c_tok * 1_000_000.0, 6) if c_tok > 0 else 0.0
+                if not (is_free and p_1m == 0 and c_1m == 0 and per_image == 0) and (
+                    p_1m > 0 or c_1m > 0 or per_image > 0
+                ):
+                    row_price: dict[str, float] = {
                         "prompt_per_1m": p_1m,
                         "completion_per_1m": c_1m,
                     }
+                    if per_image > 0:
+                        row_price["per_image_usd"] = per_image
+                    prices[norm] = row_price
 
         if is_free and not is_noise_model(mid) and mid not in seen_free:
             seen_free.add(mid)
@@ -205,6 +226,91 @@ def fetch_optional_provider_models(provider_id: str) -> list[str] | None:
     return None
 
 
+def _as_positive_float(val: Any) -> float:
+    try:
+        num = float(val)
+    except (TypeError, ValueError):
+        return 0.0
+    return num if num > 0 else 0.0
+
+
+def fetch_venice() -> tuple[list[str], dict[str, dict[str, bool]], dict[str, dict[str, float]]] | None:
+    try:
+        payload = http_get_json(VENICE_MODELS_URL)
+        rows = payload.get("data") if isinstance(payload, dict) else None
+        if not isinstance(rows, list) or not rows:
+            return None
+
+        models: list[str] = []
+        seen: set[str] = set()
+        model_meta: dict[str, dict[str, bool]] = {}
+        prices: dict[str, dict[str, float]] = {}
+
+        for entry in rows:
+            if not isinstance(entry, dict):
+                continue
+            mid = str(entry.get("id") or "").strip()
+            if not mid or mid.lower().startswith("e2ee-"):
+                continue
+            mtype = str(entry.get("type") or "").strip().lower()
+            if mtype and mtype not in VENICE_SUPPORTED_TYPES:
+                continue
+            spec = entry.get("model_spec")
+            if not isinstance(spec, dict):
+                spec = {}
+            if spec.get("offline") is True:
+                continue
+
+            if mid not in seen:
+                seen.add(mid)
+                models.append(mid)
+
+            privacy = str(spec.get("privacy") or "").strip().lower()
+            traits = [str(t).strip().lower() for t in (spec.get("traits") or [])]
+            is_private = privacy == "private"
+            is_uncensored = any("uncensored" in t for t in traits) or any(
+                tok in mid.lower() for tok in VENICE_UNCENSORED_TOKENS
+            )
+            if is_private or is_uncensored:
+                flags: dict[str, bool] = {}
+                if is_private:
+                    flags["private"] = True
+                if is_uncensored:
+                    flags["uncensored"] = True
+                model_meta[mid] = flags
+
+            pricing = spec.get("pricing")
+            if isinstance(pricing, dict):
+                in_usd = _as_positive_float((pricing.get("input") or {}).get("usd"))
+                out_usd = _as_positive_float((pricing.get("output") or {}).get("usd"))
+                img_usd = _as_positive_float((pricing.get("generation") or {}).get("usd"))
+                if img_usd <= 0 and isinstance(pricing.get("resolutions"), dict):
+                    res = pricing["resolutions"]
+                    img_usd = _as_positive_float((res.get("1K") or {}).get("usd"))
+                    if img_usd <= 0:
+                        for rv in res.values():
+                            if isinstance(rv, dict):
+                                img_usd = _as_positive_float(rv.get("usd"))
+                                if img_usd > 0:
+                                    break
+
+                if in_usd > 0 or out_usd > 0 or img_usd > 0:
+                    entry_price: dict[str, float] = {
+                        "prompt_per_1m": round(in_usd, 6),
+                        "completion_per_1m": round(out_usd, 6),
+                    }
+                    if img_usd > 0:
+                        entry_price["per_image_usd"] = round(img_usd, 6)
+                    prices["venice/" + mid.lower()] = entry_price
+
+        models.sort()
+        ordered_meta = {k: model_meta[k] for k in sorted(model_meta)}
+        return models, ordered_meta, dict(sorted(prices.items()))
+    except Exception as exc:  # noqa: BLE001 — Keep-Last-Good fallback
+        print(f"[warn] provider 'venice' refresh failed, keeping last-good list: {exc}", file=sys.stderr)
+        return None
+
+
 def main() -> int:
     base_data = yaml.safe_load(BASE_FILE.read_text(encoding="utf-8"))
     base_providers = base_data.get("providers") or []
@@ -216,20 +322,43 @@ def main() -> int:
             existing_doc = loaded
 
     existing_providers: dict[str, list[str]] = {}
+    existing_model_meta: dict[str, dict[str, dict[str, bool]]] = {}
     for p in existing_doc.get("providers") or []:
-        if isinstance(p, dict) and p.get("id") and isinstance(p.get("models"), list):
-            existing_providers[str(p["id"])] = [str(m) for m in p["models"] if str(m).strip()]
+        if not isinstance(p, dict) or not p.get("id"):
+            continue
+        pid_key = str(p["id"])
+        if isinstance(p.get("models"), list):
+            existing_providers[pid_key] = [str(m) for m in p["models"] if str(m).strip()]
+        if isinstance(p.get("model_meta"), dict):
+            existing_model_meta[pid_key] = p["model_meta"]
 
     prices, openrouter_free = fetch_openrouter()
+    venice_live = fetch_venice()
+    if venice_live is not None:
+        _, _, venice_prices = venice_live
+        for k, v in venice_prices.items():
+            if k not in prices:
+                prices[k] = v
+        prices = dict(sorted(prices.items()))
 
     providers_out: list[dict[str, Any]] = []
     for raw_p in base_providers:
         p = copy.deepcopy(raw_p)
         pid = str(p["id"])
         fallback_models = existing_providers.get(pid) or [str(m) for m in (p.get("models") or [])]
+        fallback_meta = existing_model_meta.get(pid) or p.get("model_meta")
 
         if pid == "openrouter":
             p["models"] = openrouter_free or fallback_models
+        elif pid == "venice":
+            if venice_live is not None and venice_live[0]:
+                p["models"] = venice_live[0]
+                if venice_live[1]:
+                    p["model_meta"] = venice_live[1]
+            else:
+                p["models"] = fallback_models
+                if fallback_meta:
+                    p["model_meta"] = fallback_meta
         else:
             live = fetch_optional_provider_models(pid)
             p["models"] = live if live else fallback_models

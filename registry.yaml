@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-04T03:43:13Z'
+updated_at: '2026-12-04T17:19:06Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -207,13 +207,13 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.89
-      completion_per_1m: 1.5069
+      prompt_per_1m: 0.78768
+      completion_per_1m: 1.571
     deepseek/deepseek-v4-pro-0813:
-      prompt_per_1m: 0.2891
+      prompt_per_1m: 0.1307
       completion_per_1m: 4.4
     deepseek/deepseek-v4.1-flash:
-      prompt_per_1m: 0.0505
+      prompt_per_1m: 0.0503
       completion_per_1m: 0.48
     deepseek/deepseek-v4.1-flash-1017:
       prompt_per_1m: 0.02
@@ -242,6 +242,7 @@ pricing:
     google/gemini-2.5-pro-preview:
       prompt_per_1m: 1.25
       completion_per_1m: 10.0
+      per_image_usd: 1.0e-06
     google/gemini-3-flash-preview:
       prompt_per_1m: 0.5
       completion_per_1m: 3.0
@@ -251,9 +252,11 @@ pricing:
     google/gemini-3-pro-image:
       prompt_per_1m: 2.0
       completion_per_1m: 12.0
+      per_image_usd: 2.0e-06
     google/gemini-3-pro-image-preview:
       prompt_per_1m: 2.0
       completion_per_1m: 12.0
+      per_image_usd: 2.0e-06
     google/gemini-3.1-flash-image:
       prompt_per_1m: 0.5
       completion_per_1m: 3.0
@@ -275,15 +278,19 @@ pricing:
     google/gemini-3.1-pro-preview:
       prompt_per_1m: 2.0
       completion_per_1m: 12.0
+      per_image_usd: 2.0e-06
     google/gemini-3.1-pro-preview-customtools:
       prompt_per_1m: 2.0
       completion_per_1m: 12.0
+      per_image_usd: 2.0e-06
     google/gemini-3.1-pro-preview:batch:
       prompt_per_1m: 1.0
       completion_per_1m: 6.0
+      per_image_usd: 1.0e-06
     google/gemini-3.5-flash:
       prompt_per_1m: 1.5
       completion_per_1m: 9.0
+      per_image_usd: 2.0e-06
     google/gemini-3.5-flash-lite:
       prompt_per_1m: 0.3
       completion_per_1m: 2.5
@@ -293,48 +300,60 @@ pricing:
     google/gemini-3.5-flash:batch:
       prompt_per_1m: 0.75
       completion_per_1m: 4.5
+      per_image_usd: 1.0e-06
     google/gemini-3.6-flash:
       prompt_per_1m: 0.75
       completion_per_1m: 3.75
+      per_image_usd: 1.0e-06
     google/gemini-3.6-flash:batch:
       prompt_per_1m: 0.375
       completion_per_1m: 1.875
     google/gemini-3.7-flash:
       prompt_per_1m: 0.75
       completion_per_1m: 3.75
+      per_image_usd: 1.0e-06
     google/gemini-3.7-flash:batch:
       prompt_per_1m: 0.375
       completion_per_1m: 1.875
     google/gemini-3.8-flash:
       prompt_per_1m: 0.825
       completion_per_1m: 4.125
+      per_image_usd: 1.0e-06
     google/gemini-3.8-flash:batch:
       prompt_per_1m: 0.375
       completion_per_1m: 1.875
     google/gemini-4-argon:
       prompt_per_1m: 4.0
       completion_per_1m: 20.0
+      per_image_usd: 4.0e-06
     google/gemini-4-argon:batch:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
+      per_image_usd: 2.0e-06
     google/gemini-4-carbon:
       prompt_per_1m: 4.0
       completion_per_1m: 20.0
+      per_image_usd: 4.0e-06
     google/gemini-4-carbon:batch:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
+      per_image_usd: 2.0e-06
     google/gemini-4-hydrogen:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
+      per_image_usd: 2.0e-06
     google/gemini-4-hydrogen:batch:
       prompt_per_1m: 0.75
       completion_per_1m: 3.75
+      per_image_usd: 1.0e-06
     google/gemini-4-neon:
       prompt_per_1m: 3.0
       completion_per_1m: 15.0
+      per_image_usd: 3.0e-06
     google/gemini-4-neon:batch:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
+      per_image_usd: 2.0e-06
     google/gemini-nano-banana-2.1:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
@@ -357,8 +376,8 @@ pricing:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.0765
-      completion_per_1m: 0.255
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.3
     google/gemma-4-31b-it:
       prompt_per_1m: 0.2
       completion_per_1m: 0.4
@@ -465,8 +484,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     minimax/minimax-m3.1-flash:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.6
+      prompt_per_1m: 0.075
+      completion_per_1m: 0.3
     minimax/minimax-m3:batch:
       prompt_per_1m: 0.224
       completion_per_1m: 0.88
@@ -996,8 +1015,8 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 3.6
     qwen/qwen3.5-9b:
-      prompt_per_1m: 0.083
-      completion_per_1m: 0.122
+      prompt_per_1m: 0.085
+      completion_per_1m: 0.125
     qwen/qwen3.5-flash-02-23:
       prompt_per_1m: 0.065
       completion_per_1m: 0.26
@@ -1055,6 +1074,9 @@ pricing:
     qwen/qwen3.8-omni-flash:
       prompt_per_1m: 0.15
       completion_per_1m: 0.47
+    qwen/qwen4-35b-a3b:
+      prompt_per_1m: 0.06
+      completion_per_1m: 0.36
     qwen/qwen4-max:
       prompt_per_1m: 1.425
       completion_per_1m: 4.275
@@ -1116,8 +1138,8 @@ pricing:
       prompt_per_1m: 0.074
       completion_per_1m: 0.295
     tencent/hy3:
-      prompt_per_1m: 0.132
-      completion_per_1m: 0.528
+      prompt_per_1m: 0.0825
+      completion_per_1m: 0.33
     tencent/hy4:
       prompt_per_1m: 0.417
       completion_per_1m: 1.2505
@@ -1125,8 +1147,8 @@ pricing:
       prompt_per_1m: 0.07
       completion_per_1m: 0.281
     tencent/hy4-preview:
-      prompt_per_1m: 0.834
-      completion_per_1m: 2.501
+      prompt_per_1m: 0.7506
+      completion_per_1m: 2.2509
     thedrummer/cydonia-24b-v4.1:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
@@ -1151,6 +1173,9 @@ pricing:
     thinkingmachines/inkling-small:batch:
       prompt_per_1m: 0.36
       completion_per_1m: 0.96
+    tngtech/deepseek-r1t2-chimera:
+      prompt_per_1m: 1.0
+      completion_per_1m: 2.625
     undi95/remm-slerp-l2-13b:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
@@ -1163,6 +1188,658 @@ pricing:
     upstage/solar-pro4:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
+    venice/abliteration-abliterated-model-large-flash:
+      prompt_per_1m: 1.25
+      completion_per_1m: 2.5
+    venice/abliteration-abliterated-model-large-v2:
+      prompt_per_1m: 3.0
+      completion_per_1m: 5.0
+    venice/aion-labs-aion-3-0:
+      prompt_per_1m: 3.75
+      completion_per_1m: 7.5
+    venice/aion-labs-aion-3-0-mini:
+      prompt_per_1m: 0.875
+      completion_per_1m: 1.75
+    venice/aion-labs-aion-3-5:
+      prompt_per_1m: 3.75
+      completion_per_1m: 7.5
+    venice/aion-labs-aion-3-5-mini:
+      prompt_per_1m: 0.875
+      completion_per_1m: 1.75
+    venice/amazon-ergo-1-0:
+      prompt_per_1m: 1.0
+      completion_per_1m: 3.0
+    venice/chroma:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/claude-fable-5:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    venice/claude-fable-5-1:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    venice/claude-fable-5-2:
+      prompt_per_1m: 8.0
+      completion_per_1m: 40.0
+    venice/claude-haiku-5-5:
+      prompt_per_1m: 0.1
+      completion_per_1m: 0.5
+    venice/claude-opus-4-5:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/claude-opus-4-6:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/claude-opus-4-7:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/claude-opus-4-8:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/claude-opus-5:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/claude-opus-5-5:
+      prompt_per_1m: 4.0
+      completion_per_1m: 20.0
+    venice/claude-opus-5-5-fast:
+      prompt_per_1m: 8.0
+      completion_per_1m: 40.0
+    venice/claude-opus-5-fast:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    venice/claude-sonnet-4-6:
+      prompt_per_1m: 3.0
+      completion_per_1m: 15.0
+    venice/claude-sonnet-5:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/claude-sonnet-5-5:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/deepseek-v3.2:
+      prompt_per_1m: 0.26
+      completion_per_1m: 0.38
+    venice/deepseek-v4-1-flash:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
+    venice/deepseek-v4-1-flash-1017:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
+    venice/deepseek-v4-1-flash-1017-ultrafast:
+      prompt_per_1m: 1.5
+      completion_per_1m: 6.0
+    venice/deepseek-v4-1-flash-1017-uncensored:
+      prompt_per_1m: 0.33
+      completion_per_1m: 1.32
+    venice/deepseek-v4-1-flash-uncensored:
+      prompt_per_1m: 0.33
+      completion_per_1m: 1.32
+    venice/deepseek-v4-flash:
+      prompt_per_1m: 0.138
+      completion_per_1m: 0.275
+    venice/deepseek-v4-flash-0731:
+      prompt_per_1m: 0.13
+      completion_per_1m: 0.26
+    venice/deepseek-v4-flash-0731-fast:
+      prompt_per_1m: 0.35
+      completion_per_1m: 0.7
+    venice/deepseek-v4-pro:
+      prompt_per_1m: 1.65
+      completion_per_1m: 3.301
+    venice/deepseek-v4-pro-0813:
+      prompt_per_1m: 1.65
+      completion_per_1m: 4.95
+    venice/flux-2-max:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.09
+    venice/flux-2-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.03
+    venice/flux-3-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.12
+    venice/gemini-3-1-pro-preview:
+      prompt_per_1m: 2.5
+      completion_per_1m: 15.0
+    venice/gemini-3-5-flash:
+      prompt_per_1m: 1.55
+      completion_per_1m: 9.45
+    venice/gemini-3-5-flash-lite:
+      prompt_per_1m: 0.375
+      completion_per_1m: 3.125
+    venice/gemini-3-6-flash:
+      prompt_per_1m: 0.9375
+      completion_per_1m: 4.6875
+    venice/gemini-3-7-flash:
+      prompt_per_1m: 0.9375
+      completion_per_1m: 4.6875
+    venice/gemini-3-8-flash:
+      prompt_per_1m: 0.9375
+      completion_per_1m: 4.6875
+    venice/gemini-3-flash-preview:
+      prompt_per_1m: 0.7
+      completion_per_1m: 3.75
+    venice/gemini-4-argon:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/gemini-4-carbon:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/gemini-4-hydrogen:
+      prompt_per_1m: 1.875
+      completion_per_1m: 9.375
+    venice/gemini-4-neon:
+      prompt_per_1m: 3.75
+      completion_per_1m: 18.75
+    venice/gemini-embedding-2-preview:
+      prompt_per_1m: 0.25
+      completion_per_1m: 0.25
+    venice/glm-5-3-flash-uncensored:
+      prompt_per_1m: 0.165
+      completion_per_1m: 0.55
+    venice/google-gemma-3-27b-it:
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.2
+    venice/google-gemma-4-26b-a4b-it:
+      prompt_per_1m: 0.13
+      completion_per_1m: 0.4
+    venice/google-gemma-4-31b-it:
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.36
+    venice/gpt-image-1-5:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.26
+    venice/gpt-image-2:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.27
+    venice/gpt-image-2-5-flare:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.07
+    venice/gpt-image-2-5-sunburst:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.07
+    venice/gpt-image-2-6-flare:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.09
+    venice/gpt-image-2-6-sunburst:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.09
+    venice/grok-4-20:
+      prompt_per_1m: 1.42
+      completion_per_1m: 2.83
+    venice/grok-4-20-multi-agent:
+      prompt_per_1m: 1.42
+      completion_per_1m: 2.83
+    venice/grok-4-3:
+      prompt_per_1m: 1.42
+      completion_per_1m: 2.83
+    venice/grok-4-5:
+      prompt_per_1m: 2.27
+      completion_per_1m: 6.8
+    venice/grok-4-6:
+      prompt_per_1m: 2.27
+      completion_per_1m: 6.8
+    venice/grok-4-7:
+      prompt_per_1m: 2.27
+      completion_per_1m: 6.8
+    venice/grok-imagine-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.03
+    venice/grok-imagine-image-2-0:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.07
+    venice/hunyuan-image-v3:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.09
+    venice/hy4:
+      prompt_per_1m: 1.0425
+      completion_per_1m: 3.12625
+    venice/ideogram-v4:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.06
+    venice/ideogram-v4-5:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.26
+    venice/ideogram-v4-6:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.13
+    venice/inkling-2-mini:
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.5
+    venice/kimi-k2-6:
+      prompt_per_1m: 0.75
+      completion_per_1m: 3.5
+    venice/kimi-k3:
+      prompt_per_1m: 3.75
+      completion_per_1m: 18.75
+    venice/kimi-k3-1-pro:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/kimi-k3-1-pro-highspeed:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/kimi-k3-fast-api:
+      prompt_per_1m: 4.5
+      completion_per_1m: 22.5
+    venice/kling-v4-text-to-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.08
+    venice/krea-2-turbo:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.04
+    venice/krea-3:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.07
+    venice/krea-v2-large:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.07
+    venice/krea-v2-medium:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.04
+    venice/llama-3.2-3b:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
+    venice/llama-3.3-70b:
+      prompt_per_1m: 0.7
+      completion_per_1m: 2.8
+    venice/luma-uni-1:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/luma-uni-1-max:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.12
+    venice/lustify-sdxl:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/lustify-v7:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/lustify-v8:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/mai-image-2-7:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/mai-image-2-7-flash:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.02
+    venice/minimax-h3-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.04
+    venice/minimax-m3-1-flash:
+      prompt_per_1m: 0.1875
+      completion_per_1m: 0.75
+    venice/minimax-m3-preview:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
+    venice/minimax-m4:
+      prompt_per_1m: 1.0
+      completion_per_1m: 3.875
+    venice/mistral-small-3-2-24b-instruct:
+      prompt_per_1m: 0.075
+      completion_per_1m: 0.2
+    venice/muse-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.02
+    venice/muse-spark-open:
+      prompt_per_1m: 1.5625
+      completion_per_1m: 5.3125
+    venice/muse-wonder:
+      prompt_per_1m: 5.0
+      completion_per_1m: 25.0
+    venice/nano-banana-2:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.1
+    venice/nano-banana-2-1:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.1
+    venice/nano-banana-2-lite:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.06
+    venice/nano-banana-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.18
+    venice/nvidia-nemotron-3-5-lightning-30b-a3b:
+      prompt_per_1m: 0.075
+      completion_per_1m: 0.3
+    venice/nvidia-nemotron-3-5-super-vl-120b-a12b:
+      prompt_per_1m: 0.2
+      completion_per_1m: 0.5
+    venice/nvidia-nemotron-3-ultra-550b-a55b:
+      prompt_per_1m: 0.5
+      completion_per_1m: 2.2
+    venice/olafangensan-glm-4.7-flash-heretic:
+      prompt_per_1m: 0.07
+      completion_per_1m: 0.4
+    venice/openai-gpt-4o-2024-11-20:
+      prompt_per_1m: 2.5
+      completion_per_1m: 10.0
+    venice/openai-gpt-4o-mini-2024-07-18:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
+    venice/openai-gpt-52:
+      prompt_per_1m: 1.75
+      completion_per_1m: 14.0
+    venice/openai-gpt-53-codex:
+      prompt_per_1m: 1.75
+      completion_per_1m: 14.0
+    venice/openai-gpt-54:
+      prompt_per_1m: 2.5
+      completion_per_1m: 15.0
+    venice/openai-gpt-54-mini:
+      prompt_per_1m: 0.75
+      completion_per_1m: 4.5
+    venice/openai-gpt-54-pro:
+      prompt_per_1m: 30.0
+      completion_per_1m: 180.0
+    venice/openai-gpt-55:
+      prompt_per_1m: 5.0
+      completion_per_1m: 30.0
+    venice/openai-gpt-55-pro:
+      prompt_per_1m: 30.0
+      completion_per_1m: 180.0
+    venice/openai-gpt-56-luna:
+      prompt_per_1m: 0.2
+      completion_per_1m: 1.2
+    venice/openai-gpt-56-luna-pro:
+      prompt_per_1m: 0.2
+      completion_per_1m: 1.2
+    venice/openai-gpt-56-sol:
+      prompt_per_1m: 5.0
+      completion_per_1m: 30.0
+    venice/openai-gpt-56-sol-pro:
+      prompt_per_1m: 5.0
+      completion_per_1m: 30.0
+    venice/openai-gpt-56-terra:
+      prompt_per_1m: 2.0
+      completion_per_1m: 12.0
+    venice/openai-gpt-56-terra-pro:
+      prompt_per_1m: 2.0
+      completion_per_1m: 12.0
+    venice/openai-gpt-6-astra:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    venice/openai-gpt-6-astra-pro:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    venice/openai-gpt-6-luna:
+      prompt_per_1m: 0.1
+      completion_per_1m: 0.5
+    venice/openai-gpt-6-sol:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/openai-gpt-61-sol:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/openai-gpt-61-sol-ultrafast:
+      prompt_per_1m: 12.0
+      completion_per_1m: 60.0
+    venice/openai-gpt-61-terra:
+      prompt_per_1m: 1.0
+      completion_per_1m: 5.0
+    venice/openai-gpt-62-astra:
+      prompt_per_1m: 8.0
+      completion_per_1m: 40.0
+    venice/openai-gpt-62-astra-pro:
+      prompt_per_1m: 8.0
+      completion_per_1m: 40.0
+    venice/openai-gpt-62-sol:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/openai-gpt-62-sol-pro:
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
+    venice/openai-gpt-oss-120b:
+      prompt_per_1m: 0.07
+      completion_per_1m: 0.3
+    venice/qwen-3-6-plus:
+      prompt_per_1m: 0.625
+      completion_per_1m: 3.75
+    venice/qwen-3-7-max:
+      prompt_per_1m: 2.7
+      completion_per_1m: 8.05
+    venice/qwen-3-7-plus:
+      prompt_per_1m: 0.5
+      completion_per_1m: 2.0
+    venice/qwen-3-8-2-4t-a95b:
+      prompt_per_1m: 2.0
+      completion_per_1m: 6.0
+    venice/qwen-3-8-27b:
+      prompt_per_1m: 0.45
+      completion_per_1m: 3.2
+    venice/qwen-3-8-flash:
+      prompt_per_1m: 0.14
+      completion_per_1m: 0.49
+    venice/qwen-3-8-max:
+      prompt_per_1m: 2.5
+      completion_per_1m: 7.5
+    venice/qwen-4-35b-a3b:
+      prompt_per_1m: 0.04
+      completion_per_1m: 0.3
+    venice/qwen-4-max:
+      prompt_per_1m: 1.875
+      completion_per_1m: 5.625
+    venice/qwen-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.03
+    venice/qwen-image-2:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/qwen-image-2-1-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/qwen-image-2-1-turbo:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.02
+    venice/qwen-image-2-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.1
+    venice/qwen-image-3:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.04
+    venice/qwen-image-3-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/qwen3-235b-a22b-instruct-2507:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.75
+    venice/qwen3-5-35b-a3b:
+      prompt_per_1m: 0.15
+      completion_per_1m: 1.0
+    venice/qwen3-5-397b-a17b:
+      prompt_per_1m: 0.75
+      completion_per_1m: 4.5
+    venice/qwen3-6-27b:
+      prompt_per_1m: 0.32
+      completion_per_1m: 3.2
+    venice/qwen3-6-35b-a3b:
+      prompt_per_1m: 0.1
+      completion_per_1m: 1.0
+    venice/qwen3-coder-480b-a35b-instruct-turbo:
+      prompt_per_1m: 0.35
+      completion_per_1m: 1.5
+    venice/qwen3-next-80b:
+      prompt_per_1m: 0.35
+      completion_per_1m: 1.9
+    venice/qwen3-vl-235b-a22b:
+      prompt_per_1m: 0.21
+      completion_per_1m: 1.9
+    venice/recraft-v4:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/recraft-v4-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.29
+    venice/seed-2-1-turbo:
+      prompt_per_1m: 0.625
+      completion_per_1m: 3.125
+    venice/seedream-v4:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/seedream-v5-5:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.0255
+    venice/seedream-v5-lite:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.05
+    venice/seedream-v5-pro:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.06
+    venice/text-embedding-3-large:
+      prompt_per_1m: 0.1625
+      completion_per_1m: 0.1625
+    venice/text-embedding-3-small:
+      prompt_per_1m: 0.025
+      completion_per_1m: 0.025
+    venice/text-embedding-bge-en-icl:
+      prompt_per_1m: 0.0125
+      completion_per_1m: 0.0125
+    venice/text-embedding-bge-m3:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
+    venice/text-embedding-multilingual-e5-large-instruct:
+      prompt_per_1m: 0.0125
+      completion_per_1m: 0.0125
+    venice/text-embedding-nemotron-embed-vl-1b-v2:
+      prompt_per_1m: 0.0125
+      completion_per_1m: 0.0125
+    venice/text-embedding-qwen3-0-6b:
+      prompt_per_1m: 0.0125
+      completion_per_1m: 0.0125
+    venice/text-embedding-qwen3-8b:
+      prompt_per_1m: 0.0125
+      completion_per_1m: 0.0125
+    venice/tts-chatterbox-hd:
+      prompt_per_1m: 50.0
+      completion_per_1m: 0.0
+    venice/tts-elevenlabs-turbo-v2-5:
+      prompt_per_1m: 62.5
+      completion_per_1m: 0.0
+    venice/tts-gemini-3-1-flash:
+      prompt_per_1m: 187.5
+      completion_per_1m: 0.0
+    venice/tts-gradium-v1:
+      prompt_per_1m: 47.5
+      completion_per_1m: 0.0
+    venice/tts-inworld-1-5-max:
+      prompt_per_1m: 12.5
+      completion_per_1m: 0.0
+    venice/tts-kokoro:
+      prompt_per_1m: 3.5
+      completion_per_1m: 0.0
+    venice/tts-minimax-speech-02-hd:
+      prompt_per_1m: 125.0
+      completion_per_1m: 0.0
+    venice/tts-orpheus:
+      prompt_per_1m: 62.5
+      completion_per_1m: 0.0
+    venice/tts-qwen3-0-6b:
+      prompt_per_1m: 87.5
+      completion_per_1m: 0.0
+    venice/tts-qwen3-1-7b:
+      prompt_per_1m: 112.5
+      completion_per_1m: 0.0
+    venice/tts-xai-v1:
+      prompt_per_1m: 18.75
+      completion_per_1m: 0.0
+    venice/venice-sd35:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/venice-uncensored-1-2:
+      prompt_per_1m: 0.2
+      completion_per_1m: 0.9
+    venice/venice-uncensored-role-play:
+      prompt_per_1m: 0.5
+      completion_per_1m: 2.0
+    venice/wai-illustrious:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/wan-2-7-pro-text-to-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.09375
+    venice/wan-2-7-text-to-image:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.0375
+    venice/xiaomi-mimo-v2-6-flash:
+      prompt_per_1m: 0.14
+      completion_per_1m: 0.28
+    venice/z-ai-glm-5-3:
+      prompt_per_1m: 1.75
+      completion_per_1m: 5.5
+    venice/z-ai-glm-5-3-flash:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.5
+    venice/z-ai-glm-5-turbo:
+      prompt_per_1m: 1.2
+      completion_per_1m: 4.0
+    venice/z-ai-glm-5v-turbo:
+      prompt_per_1m: 1.5
+      completion_per_1m: 5.0
+    venice/z-image-turbo:
+      prompt_per_1m: 0.0
+      completion_per_1m: 0.0
+      per_image_usd: 0.01
+    venice/zai-org-glm-4.6:
+      prompt_per_1m: 0.43
+      completion_per_1m: 1.75
+    venice/zai-org-glm-4.7:
+      prompt_per_1m: 0.4
+      completion_per_1m: 1.75
+    venice/zai-org-glm-5-2:
+      prompt_per_1m: 1.4
+      completion_per_1m: 4.4
     writer/palmyra-x5:
       prompt_per_1m: 0.6
       completion_per_1m: 6.0
@@ -1287,26 +1964,31 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     ~deepseek/deepseek-pro-latest:
-      prompt_per_1m: 0.2891
+      prompt_per_1m: 0.1307
       completion_per_1m: 4.4
     ~deepseek/deepseek-v4-flash-latest:
-      prompt_per_1m: 0.0456
+      prompt_per_1m: 0.0458
       completion_per_1m: 0.27
     ~google/gemini-carbon-latest:
       prompt_per_1m: 4.0
       completion_per_1m: 20.0
+      per_image_usd: 4.0e-06
     ~google/gemini-flash-latest:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
+      per_image_usd: 2.0e-06
     ~google/gemini-hydrogen-latest:
       prompt_per_1m: 1.5
       completion_per_1m: 7.5
+      per_image_usd: 2.0e-06
     ~google/gemini-neon-latest:
       prompt_per_1m: 3.0
       completion_per_1m: 15.0
+      per_image_usd: 3.0e-06
     ~google/gemini-pro-latest:
       prompt_per_1m: 4.0
       completion_per_1m: 20.0
+      per_image_usd: 4.0e-06
     ~moonshotai/kimi-latest:
       prompt_per_1m: 0.1453
       completion_per_1m: 12.2894
@@ -1739,3 +2421,429 @@ providers:
   models:
   - llama-3.3-70b
   - llama3.1-8b
+- id: venice
+  name: Venice AI
+  type: openai
+  tier: paid
+  billing_note: Prepaid Credits / Pay-As-You-Go
+  signup_url: https://venice.ai/settings/api
+  base_url: https://api.venice.ai/api/v1
+  env_var: VENICE_API_KEY
+  description: OpenAI-compatible API with zero-data-retention private models and uncensored text, image, and audio models
+  strip_fields:
+  - service_tier
+  models:
+  - abliteration-abliterated-model-large-flash
+  - abliteration-abliterated-model-large-v2
+  - aion-labs-aion-3-0
+  - aion-labs-aion-3-0-mini
+  - aion-labs-aion-3-5
+  - aion-labs-aion-3-5-mini
+  - amazon-ergo-1-0
+  - chroma
+  - claude-fable-5
+  - claude-fable-5-1
+  - claude-fable-5-2
+  - claude-haiku-5-5
+  - claude-opus-4-5
+  - claude-opus-4-6
+  - claude-opus-4-7
+  - claude-opus-4-8
+  - claude-opus-5
+  - claude-opus-5-5
+  - claude-opus-5-5-fast
+  - claude-opus-5-fast
+  - claude-sonnet-4-6
+  - claude-sonnet-5
+  - claude-sonnet-5-5
+  - deepseek-v3.2
+  - deepseek-v4-1-flash
+  - deepseek-v4-1-flash-1017
+  - deepseek-v4-1-flash-1017-ultrafast
+  - deepseek-v4-1-flash-1017-uncensored
+  - deepseek-v4-1-flash-uncensored
+  - deepseek-v4-flash
+  - deepseek-v4-flash-0731
+  - deepseek-v4-flash-0731-fast
+  - deepseek-v4-pro
+  - deepseek-v4-pro-0813
+  - elevenlabs/scribe-v2
+  - fal-ai/wizper
+  - flux-2-max
+  - flux-2-pro
+  - flux-3-image
+  - gemini-3-1-pro-preview
+  - gemini-3-5-flash
+  - gemini-3-5-flash-lite
+  - gemini-3-6-flash
+  - gemini-3-7-flash
+  - gemini-3-8-flash
+  - gemini-3-flash-preview
+  - gemini-4-argon
+  - gemini-4-carbon
+  - gemini-4-hydrogen
+  - gemini-4-neon
+  - gemini-embedding-2-preview
+  - glm-5-3-flash-uncensored
+  - google-gemma-3-27b-it
+  - google-gemma-4-26b-a4b-it
+  - google-gemma-4-31b-it
+  - gpt-image-1-5
+  - gpt-image-2
+  - gpt-image-2-5-flare
+  - gpt-image-2-5-sunburst
+  - gpt-image-2-6-flare
+  - gpt-image-2-6-sunburst
+  - grok-4-20
+  - grok-4-20-multi-agent
+  - grok-4-3
+  - grok-4-5
+  - grok-4-6
+  - grok-4-7
+  - grok-imagine-image
+  - grok-imagine-image-2-0
+  - hunyuan-image-v3
+  - hy4
+  - ideogram-v4
+  - ideogram-v4-5
+  - ideogram-v4-6
+  - inkling-2-mini
+  - kimi-k2-6
+  - kimi-k3
+  - kimi-k3-1-pro
+  - kimi-k3-1-pro-highspeed
+  - kimi-k3-fast-api
+  - kling-v4-text-to-image
+  - krea-2-turbo
+  - krea-3
+  - krea-v2-large
+  - krea-v2-medium
+  - llama-3.2-3b
+  - llama-3.3-70b
+  - luma-uni-1
+  - luma-uni-1-max
+  - lustify-sdxl
+  - lustify-v7
+  - lustify-v8
+  - mai-image-2-7
+  - mai-image-2-7-flash
+  - minimax-h3-image
+  - minimax-m3-1-flash
+  - minimax-m3-preview
+  - minimax-m4
+  - mistral-small-3-2-24b-instruct
+  - muse-image
+  - muse-spark-open
+  - muse-wonder
+  - nano-banana-2
+  - nano-banana-2-1
+  - nano-banana-2-lite
+  - nano-banana-pro
+  - nvidia-nemotron-3-5-lightning-30b-a3b
+  - nvidia-nemotron-3-5-super-vl-120b-a12b
+  - nvidia-nemotron-3-ultra-550b-a55b
+  - nvidia/parakeet-tdt-0.6b-v3
+  - olafangensan-glm-4.7-flash-heretic
+  - openai-gpt-4o-2024-11-20
+  - openai-gpt-4o-mini-2024-07-18
+  - openai-gpt-52
+  - openai-gpt-53-codex
+  - openai-gpt-54
+  - openai-gpt-54-mini
+  - openai-gpt-54-pro
+  - openai-gpt-55
+  - openai-gpt-55-pro
+  - openai-gpt-56-luna
+  - openai-gpt-56-luna-pro
+  - openai-gpt-56-sol
+  - openai-gpt-56-sol-pro
+  - openai-gpt-56-terra
+  - openai-gpt-56-terra-pro
+  - openai-gpt-6-astra
+  - openai-gpt-6-astra-pro
+  - openai-gpt-6-luna
+  - openai-gpt-6-sol
+  - openai-gpt-61-sol
+  - openai-gpt-61-sol-ultrafast
+  - openai-gpt-61-terra
+  - openai-gpt-62-astra
+  - openai-gpt-62-astra-pro
+  - openai-gpt-62-sol
+  - openai-gpt-62-sol-pro
+  - openai-gpt-oss-120b
+  - openai/whisper-large-v3
+  - qwen-3-6-plus
+  - qwen-3-7-max
+  - qwen-3-7-plus
+  - qwen-3-8-2-4t-a95b
+  - qwen-3-8-27b
+  - qwen-3-8-flash
+  - qwen-3-8-max
+  - qwen-4-35b-a3b
+  - qwen-4-max
+  - qwen-image
+  - qwen-image-2
+  - qwen-image-2-1-pro
+  - qwen-image-2-1-turbo
+  - qwen-image-2-pro
+  - qwen-image-3
+  - qwen-image-3-pro
+  - qwen3-235b-a22b-instruct-2507
+  - qwen3-5-35b-a3b
+  - qwen3-5-397b-a17b
+  - qwen3-6-27b
+  - qwen3-6-35b-a3b
+  - qwen3-coder-480b-a35b-instruct-turbo
+  - qwen3-next-80b
+  - qwen3-vl-235b-a22b
+  - recraft-v4
+  - recraft-v4-pro
+  - seed-2-1-turbo
+  - seedream-v4
+  - seedream-v5-5
+  - seedream-v5-lite
+  - seedream-v5-pro
+  - stt-xai-v1
+  - text-embedding-3-large
+  - text-embedding-3-small
+  - text-embedding-bge-en-icl
+  - text-embedding-bge-m3
+  - text-embedding-multilingual-e5-large-instruct
+  - text-embedding-nemotron-embed-vl-1b-v2
+  - text-embedding-qwen3-0-6b
+  - text-embedding-qwen3-8b
+  - tts-chatterbox-hd
+  - tts-elevenlabs-turbo-v2-5
+  - tts-gemini-3-1-flash
+  - tts-gradium-v1
+  - tts-inworld-1-5-max
+  - tts-kokoro
+  - tts-minimax-speech-02-hd
+  - tts-orpheus
+  - tts-qwen3-0-6b
+  - tts-qwen3-1-7b
+  - tts-xai-v1
+  - venice-sd35
+  - venice-uncensored-1-2
+  - venice-uncensored-role-play
+  - wai-Illustrious
+  - wan-2-7-pro-text-to-image
+  - wan-2-7-text-to-image
+  - xiaomi-mimo-v2-6-flash
+  - z-ai-glm-5-3
+  - z-ai-glm-5-3-flash
+  - z-ai-glm-5-turbo
+  - z-ai-glm-5v-turbo
+  - z-image-turbo
+  - zai-org-glm-4.6
+  - zai-org-glm-4.7
+  - zai-org-glm-5-2
+  model_meta:
+    abliteration-abliterated-model-large-flash:
+      uncensored: true
+    abliteration-abliterated-model-large-v2:
+      uncensored: true
+    amazon-ergo-1-0:
+      private: true
+    chroma:
+      private: true
+    deepseek-v3.2:
+      private: true
+    deepseek-v4-1-flash:
+      private: true
+    deepseek-v4-1-flash-1017:
+      private: true
+    deepseek-v4-1-flash-1017-ultrafast:
+      private: true
+    deepseek-v4-1-flash-1017-uncensored:
+      private: true
+      uncensored: true
+    deepseek-v4-1-flash-uncensored:
+      private: true
+      uncensored: true
+    deepseek-v4-flash:
+      private: true
+    deepseek-v4-flash-0731:
+      private: true
+    deepseek-v4-flash-0731-fast:
+      private: true
+    deepseek-v4-pro:
+      private: true
+    deepseek-v4-pro-0813:
+      private: true
+    fal-ai/wizper:
+      private: true
+    glm-5-3-flash-uncensored:
+      private: true
+      uncensored: true
+    google-gemma-3-27b-it:
+      private: true
+    google-gemma-4-26b-a4b-it:
+      private: true
+    google-gemma-4-31b-it:
+      private: true
+    grok-4-20:
+      private: true
+    grok-4-20-multi-agent:
+      private: true
+    grok-4-3:
+      private: true
+    grok-4-5:
+      private: true
+    grok-4-6:
+      private: true
+    grok-4-7:
+      private: true
+    grok-imagine-image:
+      private: true
+    grok-imagine-image-2-0:
+      private: true
+    hunyuan-image-v3:
+      private: true
+    hy4:
+      private: true
+    inkling-2-mini:
+      private: true
+    kimi-k2-6:
+      private: true
+    kimi-k3:
+      private: true
+    kimi-k3-1-pro:
+      private: true
+    kimi-k3-fast-api:
+      private: true
+    krea-2-turbo:
+      private: true
+    llama-3.2-3b:
+      private: true
+    llama-3.3-70b:
+      private: true
+    lustify-sdxl:
+      private: true
+      uncensored: true
+    lustify-v7:
+      private: true
+      uncensored: true
+    lustify-v8:
+      private: true
+      uncensored: true
+    minimax-m3-1-flash:
+      private: true
+    minimax-m3-preview:
+      private: true
+    mistral-small-3-2-24b-instruct:
+      private: true
+    muse-spark-open:
+      private: true
+    nvidia-nemotron-3-5-lightning-30b-a3b:
+      private: true
+    nvidia-nemotron-3-5-super-vl-120b-a12b:
+      private: true
+    nvidia-nemotron-3-ultra-550b-a55b:
+      private: true
+    nvidia/parakeet-tdt-0.6b-v3:
+      private: true
+    olafangensan-glm-4.7-flash-heretic:
+      private: true
+      uncensored: true
+    openai-gpt-oss-120b:
+      private: true
+    openai/whisper-large-v3:
+      private: true
+    qwen-3-8-2-4t-a95b:
+      private: true
+    qwen-3-8-27b:
+      private: true
+    qwen-4-35b-a3b:
+      private: true
+    qwen-4-max:
+      private: true
+    qwen3-235b-a22b-instruct-2507:
+      private: true
+    qwen3-5-35b-a3b:
+      private: true
+    qwen3-6-27b:
+      private: true
+    qwen3-6-35b-a3b:
+      private: true
+    qwen3-coder-480b-a35b-instruct-turbo:
+      private: true
+    qwen3-next-80b:
+      private: true
+    qwen3-vl-235b-a22b:
+      private: true
+    stt-xai-v1:
+      private: true
+    text-embedding-bge-en-icl:
+      private: true
+    text-embedding-bge-m3:
+      private: true
+    text-embedding-multilingual-e5-large-instruct:
+      private: true
+    text-embedding-nemotron-embed-vl-1b-v2:
+      private: true
+    text-embedding-qwen3-0-6b:
+      private: true
+    text-embedding-qwen3-8b:
+      private: true
+    tts-chatterbox-hd:
+      private: true
+    tts-kokoro:
+      private: true
+    tts-orpheus:
+      private: true
+    tts-qwen3-0-6b:
+      private: true
+    tts-qwen3-1-7b:
+      private: true
+    tts-xai-v1:
+      private: true
+    venice-sd35:
+      private: true
+    venice-uncensored-1-2:
+      private: true
+      uncensored: true
+    venice-uncensored-role-play:
+      private: true
+      uncensored: true
+    wai-Illustrious:
+      private: true
+    xiaomi-mimo-v2-6-flash:
+      private: true
+    z-ai-glm-5-3:
+      private: true
+    z-ai-glm-5-3-flash:
+      private: true
+    z-image-turbo:
+      private: true
+    zai-org-glm-4.6:
+      private: true
+    zai-org-glm-4.7:
+      private: true
+    zai-org-glm-5-2:
+      private: true
+- id: featherless
+  name: Featherless AI
+  type: openai
+  tier: paid
+  billing_note: Subscription / Prepaid
+  signup_url: https://featherless.ai/account/api-keys
+  base_url: https://api.featherless.ai/v1
+  env_var: FEATHERLESS_API_KEY
+  description: Serverless inference for open-weights and community abliterated Hugging Face models
+  strip_fields:
+  - service_tier
+  - stream_options
+  models: []
+- id: nanogpt
+  name: NanoGPT
+  type: openai
+  tier: paid
+  billing_note: Prepaid Credits
+  signup_url: https://nano-gpt.com/api
+  base_url: https://nano-gpt.com/api/v1
+  env_var: NANOGPT_API_KEY
+  description: Pay-as-you-go multi-model API including uncensored and abliterated models
+  strip_fields:
+  - service_tier
+  models: []

@@ -275,3 +275,74 @@ providers:
     models:
       - llama-3.3-70b
       - llama3.1-8b
+
+  - id: venice
+    name: Venice AI
+    type: openai
+    tier: paid
+    billing_note: Prepaid Credits / Pay-As-You-Go
+    signup_url: https://venice.ai/settings/api
+    base_url: https://api.venice.ai/api/v1
+    env_var: VENICE_API_KEY
+    description: OpenAI-compatible API with zero-data-retention private models and uncensored text, image, and audio models
+    strip_fields:
+      - service_tier
+    models:
+      - deepseek-v4-1-flash-1017-uncensored
+      - venice-uncensored-1-2
+      - glm-5-3-flash-uncensored
+      - olafangensan-glm-4.7-flash-heretic
+      - deepseek-v4-pro
+      - qwen-4-max
+      - lustify-v8
+      - z-image-turbo
+      - abliteration-abliterated-model-large-v2
+    model_meta:
+      deepseek-v4-1-flash-1017-uncensored:
+        private: true
+        uncensored: true
+      venice-uncensored-1-2:
+        private: true
+        uncensored: true
+      glm-5-3-flash-uncensored:
+        private: true
+        uncensored: true
+      olafangensan-glm-4.7-flash-heretic:
+        private: true
+        uncensored: true
+      deepseek-v4-pro:
+        private: true
+      qwen-4-max:
+        private: true
+      lustify-v8:
+        private: true
+        uncensored: true
+      z-image-turbo:
+        private: true
+      abliteration-abliterated-model-large-v2:
+        uncensored: true
+
+  - id: featherless
+    name: Featherless AI
+    type: openai
+    tier: paid
+    billing_note: Subscription / Prepaid
+    signup_url: https://featherless.ai/account/api-keys
+    base_url: https://api.featherless.ai/v1
+    env_var: FEATHERLESS_API_KEY
+    description: Serverless inference for open-weights and community abliterated Hugging Face models
+    strip_fields:
+      - service_tier
+      - stream_options
+
+  - id: nanogpt
+    name: NanoGPT
+    type: openai
+    tier: paid
+    billing_note: Prepaid Credits
+    signup_url: https://nano-gpt.com/api
+    base_url: https://nano-gpt.com/api/v1
+    env_var: NANOGPT_API_KEY
+    description: Pay-as-you-go multi-model API including uncensored and abliterated models
+    strip_fields:
+      - service_tier
