@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-03T01:17:51Z'
+updated_at: '2026-12-04T03:43:13Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -198,8 +198,8 @@ pricing:
       prompt_per_1m: 0.09
       completion_per_1m: 0.18
     deepseek/deepseek-v4-flash-0731:
-      prompt_per_1m: 0.13
-      completion_per_1m: 0.23
+      prompt_per_1m: 0.0458
+      completion_per_1m: 0.27
     deepseek/deepseek-v4-flash-0731:batch:
       prompt_per_1m: 0.048
       completion_per_1m: 0.144
@@ -207,13 +207,13 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.888188
-      completion_per_1m: 1.5082
+      prompt_per_1m: 0.89
+      completion_per_1m: 1.5069
     deepseek/deepseek-v4-pro-0813:
-      prompt_per_1m: 0.275
-      completion_per_1m: 4.3
+      prompt_per_1m: 0.2891
+      completion_per_1m: 4.4
     deepseek/deepseek-v4.1-flash:
-      prompt_per_1m: 0.051
+      prompt_per_1m: 0.0505
       completion_per_1m: 0.48
     deepseek/deepseek-v4.1-flash-1017:
       prompt_per_1m: 0.02
@@ -375,8 +375,8 @@ pricing:
       prompt_per_1m: 0.06
       completion_per_1m: 0.18
     inclusionai/ling-3.1-flash:
-      prompt_per_1m: 0.075
-      completion_per_1m: 0.225
+      prompt_per_1m: 0.3
+      completion_per_1m: 0.9
     inclusionai/ling-3.2-air:
       prompt_per_1m: 0.5
       completion_per_1m: 1.0
@@ -426,8 +426,8 @@ pricing:
       prompt_per_1m: 0.1
       completion_per_1m: 0.5
     meta/muse-glimmer-30b:
-      prompt_per_1m: 0.25
-      completion_per_1m: 1.1
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
     meta/muse-glimmer-30b:batch:
       prompt_per_1m: 0.24
       completion_per_1m: 0.96
@@ -470,6 +470,9 @@ pricing:
     minimax/minimax-m3:batch:
       prompt_per_1m: 0.224
       completion_per_1m: 0.88
+    minimax/minimax-m4:
+      prompt_per_1m: 0.8
+      completion_per_1m: 3.1
     mistralai/codestral-2508:
       prompt_per_1m: 0.3
       completion_per_1m: 0.9
@@ -591,7 +594,7 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 2.15
     nvidia/nemotron-3.5-lightning:
-      prompt_per_1m: 0.05
+      prompt_per_1m: 0.06
       completion_per_1m: 0.16
     nvidia/nemotron-3.5-super-vl:
       prompt_per_1m: 0.15
@@ -1008,8 +1011,8 @@ pricing:
       prompt_per_1m: 0.25
       completion_per_1m: 2.0
     qwen/qwen3.6-35b-a3b:
-      prompt_per_1m: 0.111
-      completion_per_1m: 0.833
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.9
     qwen/qwen3.6-flash:
       prompt_per_1m: 0.1875
       completion_per_1m: 1.125
@@ -1059,7 +1062,7 @@ pricing:
       prompt_per_1m: 0.15
       completion_per_1m: 1.875
     reflection/beam-1.0-501b-a23b:
-      prompt_per_1m: 0.25
+      prompt_per_1m: 0.3
       completion_per_1m: 1.0
     rekaai/reka-edge:
       prompt_per_1m: 0.1
@@ -1074,8 +1077,8 @@ pricing:
       prompt_per_1m: 1.0
       completion_per_1m: 3.0
     ricursiveai/ripple-65b-preview:
-      prompt_per_1m: 0.1
-      completion_per_1m: 0.3
+      prompt_per_1m: 0.2
+      completion_per_1m: 0.6
     sakana/fugu-max:
       prompt_per_1m: 2.0
       completion_per_1m: 6.0
@@ -1086,8 +1089,8 @@ pricing:
       prompt_per_1m: 5.0
       completion_per_1m: 30.0
     sakana/sakana-namazu:
-      prompt_per_1m: 0.95
-      completion_per_1m: 4.0
+      prompt_per_1m: 1.9
+      completion_per_1m: 6.0
     sao10k/l3-lunaris-8b:
       prompt_per_1m: 0.04
       completion_per_1m: 0.05
@@ -1101,9 +1104,6 @@ pricing:
       prompt_per_1m: 0.2
       completion_per_1m: 1.15
     stepfun/step-5:
-      prompt_per_1m: 1.0
-      completion_per_1m: 2.7
-    stepfun/step-5-preview:
       prompt_per_1m: 1.0
       completion_per_1m: 2.7
     tencent/hy-mt2-1.8b:
@@ -1151,18 +1151,12 @@ pricing:
     thinkingmachines/inkling-small:batch:
       prompt_per_1m: 0.36
       completion_per_1m: 0.96
-    tngtech/deepseek-r1t2-chimera:
-      prompt_per_1m: 1.0
-      completion_per_1m: 2.625
     undi95/remm-slerp-l2-13b:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
     upstage/solar-mini-4-5:
       prompt_per_1m: 0.01
       completion_per_1m: 0.04
-    upstage/solar-mini4:
-      prompt_per_1m: 0.05
-      completion_per_1m: 0.2
     upstage/solar-pro-4-contributor:
       prompt_per_1m: 0.09
       completion_per_1m: 0.36
@@ -1293,7 +1287,7 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     ~deepseek/deepseek-pro-latest:
-      prompt_per_1m: 0.2475
+      prompt_per_1m: 0.2891
       completion_per_1m: 4.4
     ~deepseek/deepseek-v4-flash-latest:
       prompt_per_1m: 0.0456
@@ -1388,6 +1382,7 @@ providers:
   - nvidia/nemotron-3.5-lightning:free
   - nvidia/nemotron-3.5-super-vl:free
   - openrouter/free
+  - particle-ai/particle-1:free
   - recursive/flint-v1.1:free
   - scaledown/toolcall:free
   - ~recursive/flint-latest:free
