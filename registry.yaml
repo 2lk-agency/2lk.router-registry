@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-04T17:19:06Z'
+updated_at: '2026-12-05T11:19:49Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -30,8 +30,8 @@ pricing:
       prompt_per_1m: 1.0
       completion_per_1m: 3.0
     amazon/nova-2-lite-v1:
-      prompt_per_1m: 0.3
-      completion_per_1m: 2.5
+      prompt_per_1m: 0.33
+      completion_per_1m: 2.75
     amazon/nova-lite-v1:
       prompt_per_1m: 0.06
       completion_per_1m: 0.24
@@ -44,9 +44,6 @@ pricing:
     amazon/nova-pro-v1:
       prompt_per_1m: 0.8
       completion_per_1m: 3.2
-    anthracite-org/magnum-v4-72b:
-      prompt_per_1m: 2.5
-      completion_per_1m: 5.0
     anthropic/claude-fable-5:
       prompt_per_1m: 10.0
       completion_per_1m: 50.0
@@ -77,6 +74,15 @@ pricing:
     anthropic/claude-haiku-5.5:batch:
       prompt_per_1m: 0.05
       completion_per_1m: 0.25
+    anthropic/claude-mythos-5:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    anthropic/claude-mythos-5.1:
+      prompt_per_1m: 10.0
+      completion_per_1m: 50.0
+    anthropic/claude-mythos-5.2:
+      prompt_per_1m: 8.0
+      completion_per_1m: 40.0
     anthropic/claude-opus-4.1:
       prompt_per_1m: 15.0
       completion_per_1m: 75.0
@@ -189,8 +195,8 @@ pricing:
       prompt_per_1m: 0.27
       completion_per_1m: 1.0
     deepseek/deepseek-v3.2:
-      prompt_per_1m: 0.26
-      completion_per_1m: 0.38
+      prompt_per_1m: 0.259
+      completion_per_1m: 0.8
     deepseek/deepseek-v3.2-exp:
       prompt_per_1m: 0.27
       completion_per_1m: 0.41
@@ -207,8 +213,8 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.78768
-      completion_per_1m: 1.571
+      prompt_per_1m: 0.30096
+      completion_per_1m: 1.5497
     deepseek/deepseek-v4-pro-0813:
       prompt_per_1m: 0.1307
       completion_per_1m: 4.4
@@ -376,14 +382,14 @@ pricing:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.09
-      completion_per_1m: 0.3
+      prompt_per_1m: 0.0675
+      completion_per_1m: 0.225
     google/gemma-4-31b-it:
       prompt_per_1m: 0.2
       completion_per_1m: 0.4
     gryphe/mythomax-l2-13b:
-      prompt_per_1m: 0.3
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.08
+      completion_per_1m: 0.11
     ibm-granite/granite-4.2-8b:
       prompt_per_1m: 0.06
       completion_per_1m: 0.15
@@ -417,9 +423,6 @@ pricing:
     liquid/lfm-3-1.7b:
       prompt_per_1m: 0.08
       completion_per_1m: 0.2
-    mancer/weaver:
-      prompt_per_1m: 0.3
-      completion_per_1m: 0.5
     meta-llama/llama-3.1-70b-instruct:
       prompt_per_1m: 0.72
       completion_per_1m: 0.72
@@ -484,8 +487,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     minimax/minimax-m3.1-flash:
-      prompt_per_1m: 0.075
-      completion_per_1m: 0.3
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
     minimax/minimax-m3:batch:
       prompt_per_1m: 0.224
       completion_per_1m: 0.88
@@ -568,14 +571,14 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 2.5
     moonshotai/kimi-k2.6:
-      prompt_per_1m: 0.65
-      completion_per_1m: 3.41
+      prompt_per_1m: 0.95
+      completion_per_1m: 4.0
     moonshotai/kimi-k2.7-code:
       prompt_per_1m: 0.63
       completion_per_1m: 3.5
     moonshotai/kimi-k3:
       prompt_per_1m: 0.192
-      completion_per_1m: 16.0
+      completion_per_1m: 15.9
     moonshotai/kimi-k3.1-pro:
       prompt_per_1m: 0.253
       completion_per_1m: 8.8
@@ -765,6 +768,9 @@ pricing:
     openai/gpt-5.5:batch:
       prompt_per_1m: 2.5
       completion_per_1m: 15.0
+    openai/gpt-5.6-cyber:
+      prompt_per_1m: 12.5
+      completion_per_1m: 75.0
     openai/gpt-5.6-luna:
       prompt_per_1m: 0.2
       completion_per_1m: 1.2
@@ -898,8 +904,8 @@ pricing:
       prompt_per_1m: 5.0
       completion_per_1m: 30.0
     openai/gpt-oss-120b:
-      prompt_per_1m: 0.03
-      completion_per_1m: 0.187
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.36
     openai/gpt-oss-120b:batch:
       prompt_per_1m: 0.0296
       completion_per_1m: 0.136
@@ -1030,8 +1036,8 @@ pricing:
       prompt_per_1m: 0.25
       completion_per_1m: 2.0
     qwen/qwen3.6-35b-a3b:
-      prompt_per_1m: 0.12
-      completion_per_1m: 0.9
+      prompt_per_1m: 0.103
+      completion_per_1m: 0.775
     qwen/qwen3.6-flash:
       prompt_per_1m: 0.1875
       completion_per_1m: 1.125
@@ -1138,17 +1144,17 @@ pricing:
       prompt_per_1m: 0.074
       completion_per_1m: 0.295
     tencent/hy3:
-      prompt_per_1m: 0.0825
-      completion_per_1m: 0.33
+      prompt_per_1m: 0.132
+      completion_per_1m: 0.528
     tencent/hy4:
-      prompt_per_1m: 0.417
-      completion_per_1m: 1.2505
+      prompt_per_1m: 0.834
+      completion_per_1m: 2.501
     tencent/hy4-flash:
       prompt_per_1m: 0.07
       completion_per_1m: 0.281
     tencent/hy4-preview:
-      prompt_per_1m: 0.7506
-      completion_per_1m: 2.2509
+      prompt_per_1m: 0.834
+      completion_per_1m: 2.501
     thedrummer/cydonia-24b-v4.1:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
@@ -1176,9 +1182,6 @@ pricing:
     tngtech/deepseek-r1t2-chimera:
       prompt_per_1m: 1.0
       completion_per_1m: 2.625
-    undi95/remm-slerp-l2-13b:
-      prompt_per_1m: 0.3
-      completion_per_1m: 0.5
     upstage/solar-mini-4-5:
       prompt_per_1m: 0.01
       completion_per_1m: 0.04
