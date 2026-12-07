@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-06T11:09:08Z'
+updated_at: '2026-12-07T12:21:59Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -146,6 +146,9 @@ pricing:
     anthropic/claude-sonnet-5:batch:
       prompt_per_1m: 1.0
       completion_per_1m: 5.0
+    baidu/ernie-5.5-flash-preview:
+      prompt_per_1m: 0.28
+      completion_per_1m: 1.13
     baidu/ernie-light-dt-1.0-intl:
       prompt_per_1m: 1.13
       completion_per_1m: 3.94
@@ -216,7 +219,7 @@ pricing:
       prompt_per_1m: 0.89
       completion_per_1m: 1.5069
     deepseek/deepseek-v4-pro-0813:
-      prompt_per_1m: 0.1307
+      prompt_per_1m: 0.3
       completion_per_1m: 4.4
     deepseek/deepseek-v4.1-flash:
       prompt_per_1m: 0.0503
@@ -377,13 +380,13 @@ pricing:
       completion_per_1m: 0.15
     google/gemma-3-27b-it:
       prompt_per_1m: 0.08
-      completion_per_1m: 0.45
+      completion_per_1m: 0.16
     google/gemma-3-4b-it:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.0675
-      completion_per_1m: 0.225
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.3
     google/gemma-4-31b-it:
       prompt_per_1m: 0.2
       completion_per_1m: 0.4
@@ -406,8 +409,8 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 1.0
     inclusionai/lingsante-3.1-air-vl:
-      prompt_per_1m: 0.06
-      completion_per_1m: 0.18
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.36
     inference-net/schematron-v2-small:
       prompt_per_1m: 0.05
       completion_per_1m: 0.23
@@ -1012,8 +1015,8 @@ pricing:
       prompt_per_1m: 0.25
       completion_per_1m: 2.0
     qwen/qwen3.6-35b-a3b:
-      prompt_per_1m: 0.113
-      completion_per_1m: 0.85
+      prompt_per_1m: 0.12
+      completion_per_1m: 0.9
     qwen/qwen3.6-flash:
       prompt_per_1m: 0.1875
       completion_per_1m: 1.125
@@ -1861,8 +1864,8 @@ pricing:
       prompt_per_1m: 0.14
       completion_per_1m: 0.28
     xiaomi/mimo-v2.6-flash-mopd:
-      prompt_per_1m: 0.25
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.5
+      completion_per_1m: 1.0
     xiaomi/mimo-v2.6-pro:
       prompt_per_1m: 0.435
       completion_per_1m: 0.87
@@ -1906,8 +1909,8 @@ pricing:
       prompt_per_1m: 0.0697
       completion_per_1m: 1.4
     z-ai/glm-5.3-flash:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.0356
+      completion_per_1m: 0.0815
     z-ai/glm-5.3-flash:batch:
       prompt_per_1m: 0.023
       completion_per_1m: 0.068
@@ -1951,7 +1954,7 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     ~deepseek/deepseek-pro-latest:
-      prompt_per_1m: 0.1307
+      prompt_per_1m: 0.3
       completion_per_1m: 4.4
     ~deepseek/deepseek-v4-flash-latest:
       prompt_per_1m: 0.0458
@@ -2042,7 +2045,6 @@ providers:
   - service_tier
   max_embed_batch: 64
   models:
-  - baidu/ernie-5.5-flash-preview:free
   - google/gemma-4-26b-a4b-it:free
   - google/gemma-4-31b-it:free
   - liquid/lfm-3-1.7b:free
@@ -2148,6 +2150,8 @@ providers:
   - c4ai-aya-expanse-32b
   - c4ai-aya-vision-32b
   - cohere-transcribe-03-2026
+  - cohere-transcribe-2.0
+  - cohere-transcribe-2.0-nano
   - command-a-03-2025
   - command-a-plus-05-2026
   - command-a-reasoning-08-2025
