@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-12T17:30:49Z'
+updated_at: '2026-12-13T16:51:50Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -766,8 +766,8 @@ pricing:
       prompt_per_1m: 0.1
       completion_per_1m: 0.6
     openai/gpt-5.6-sol:
-      prompt_per_1m: 5.0
-      completion_per_1m: 30.0
+      prompt_per_1m: 5.5
+      completion_per_1m: 33.0
     openai/gpt-5.6-sol-pro:
       prompt_per_1m: 5.0
       completion_per_1m: 30.0
@@ -976,8 +976,8 @@ pricing:
       prompt_per_1m: 0.09
       completion_per_1m: 1.1
     qwen/qwen3-vl-235b-a22b-instruct:
-      prompt_per_1m: 0.21
-      completion_per_1m: 1.9
+      prompt_per_1m: 0.2
+      completion_per_1m: 0.88
     qwen/qwen3-vl-30b-a3b-instruct:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
@@ -997,8 +997,8 @@ pricing:
       prompt_per_1m: 0.14
       completion_per_1m: 1.0
     qwen/qwen3.5-397b-a17b:
-      prompt_per_1m: 0.45
-      completion_per_1m: 3.0
+      prompt_per_1m: 0.6
+      completion_per_1m: 3.6
     qwen/qwen3.5-9b:
       prompt_per_1m: 0.085
       completion_per_1m: 0.125
@@ -1018,8 +1018,8 @@ pricing:
       prompt_per_1m: 0.249
       completion_per_1m: 2.43
     qwen/qwen3.6-35b-a3b:
-      prompt_per_1m: 0.12
-      completion_per_1m: 0.9
+      prompt_per_1m: 0.117
+      completion_per_1m: 0.878
     qwen/qwen3.6-flash:
       prompt_per_1m: 0.1875
       completion_per_1m: 1.125
@@ -1042,8 +1042,8 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 6.0
     qwen/qwen3.8-27b:
-      prompt_per_1m: 0.06
-      completion_per_1m: 1.96
+      prompt_per_1m: 0.04
+      completion_per_1m: 1.35
     qwen/qwen3.8-27b:batch:
       prompt_per_1m: 0.16
       completion_per_1m: 2.0
@@ -1069,8 +1069,8 @@ pricing:
       prompt_per_1m: 0.024
       completion_per_1m: 0.144
     qwen/qwen4-35b-a3b:tee:
-      prompt_per_1m: 0.039
-      completion_per_1m: 0.29
+      prompt_per_1m: 0.029
+      completion_per_1m: 0.175
     qwen/qwen4-max:
       prompt_per_1m: 1.425
       completion_per_1m: 4.275
@@ -1897,8 +1897,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 0.9
     z-ai/glm-4.7:
-      prompt_per_1m: 0.4
-      completion_per_1m: 1.75
+      prompt_per_1m: 0.6
+      completion_per_1m: 2.2
     z-ai/glm-4.7-flash:
       prompt_per_1m: 0.0605
       completion_per_1m: 0.4
@@ -1915,8 +1915,8 @@ pricing:
       prompt_per_1m: 0.94
       completion_per_1m: 2.95
     z-ai/glm-5.2:
-      prompt_per_1m: 0.007
-      completion_per_1m: 5.8
+      prompt_per_1m: 0.62
+      completion_per_1m: 2.42
     z-ai/glm-5.3:
       prompt_per_1m: 0.0697
       completion_per_1m: 1.4
@@ -1995,8 +1995,8 @@ pricing:
       prompt_per_1m: 0.192
       completion_per_1m: 15.9
     ~moonshotai/kimi-pro-latest:
-      prompt_per_1m: 0.2403
-      completion_per_1m: 8.1523
+      prompt_per_1m: 0.253
+      completion_per_1m: 8.1
     ~openai/gpt-astra-latest:
       prompt_per_1m: 8.0
       completion_per_1m: 40.0
@@ -2017,7 +2017,7 @@ pricing:
       completion_per_1m: 6.0
     ~z-ai/glm-flash-latest:
       prompt_per_1m: 0.0356
-      completion_per_1m: 0.0784
+      completion_per_1m: 0.0815
     ~z-ai/glm-flash-latest:tee:
       prompt_per_1m: 0.08
       completion_per_1m: 0.5
