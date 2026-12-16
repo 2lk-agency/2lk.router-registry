@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-15T22:23:18Z'
+updated_at: '2026-12-16T13:50:14Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -183,8 +183,8 @@ pricing:
       prompt_per_1m: 0.0375
       completion_per_1m: 0.15
     deepseek/deepseek-chat:
-      prompt_per_1m: 0.32
-      completion_per_1m: 0.89
+      prompt_per_1m: 0.2574
+      completion_per_1m: 1.0287
     deepseek/deepseek-chat-v3-0324:
       prompt_per_1m: 0.25
       completion_per_1m: 1.0
@@ -216,17 +216,17 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.67276
-      completion_per_1m: 1.5592
+      prompt_per_1m: 0.888188
+      completion_per_1m: 1.5082
     deepseek/deepseek-v4-pro-0813:
-      prompt_per_1m: 0.55
-      completion_per_1m: 2.0
+      prompt_per_1m: 0.66
+      completion_per_1m: 1.98
     deepseek/deepseek-v4.1-flash:
       prompt_per_1m: 0.05
       completion_per_1m: 0.48
     deepseek/deepseek-v4.1-flash-1017:
-      prompt_per_1m: 0.036
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.045
+      completion_per_1m: 0.25
     deepseek/deepseek-v4.1-flash-1017:batch:
       prompt_per_1m: 0.035
       completion_per_1m: 0.149
@@ -400,8 +400,8 @@ pricing:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.0765
-      completion_per_1m: 0.2295
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.27
     google/gemma-4-26b-a4b-it:tee:
       prompt_per_1m: 0.032
       completion_per_1m: 0.117
@@ -474,6 +474,9 @@ pricing:
     meta/muse-ember:
       prompt_per_1m: 0.1
       completion_per_1m: 0.5
+    meta/muse-ember-1.1:
+      prompt_per_1m: 0.07
+      completion_per_1m: 0.35
     meta/muse-glimmer-30b:
       prompt_per_1m: 0.13
       completion_per_1m: 0.9
@@ -514,8 +517,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     minimax/minimax-m3.1-flash:
-      prompt_per_1m: 0.075
-      completion_per_1m: 0.3
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
     minimax/minimax-m3:batch:
       prompt_per_1m: 0.224
       completion_per_1m: 0.88
@@ -1000,14 +1003,14 @@ pricing:
       prompt_per_1m: 0.18
       completion_per_1m: 1.5
     qwen/qwen3.5-35b-a3b:
-      prompt_per_1m: 0.14
-      completion_per_1m: 1.0
+      prompt_per_1m: 0.065
+      completion_per_1m: 0.75
     qwen/qwen3.5-397b-a17b:
       prompt_per_1m: 0.6
       completion_per_1m: 3.6
     qwen/qwen3.5-9b:
-      prompt_per_1m: 0.085
-      completion_per_1m: 0.125
+      prompt_per_1m: 0.074
+      completion_per_1m: 0.108
     qwen/qwen3.5-flash-02-23:
       prompt_per_1m: 0.065
       completion_per_1m: 0.26
@@ -1165,8 +1168,8 @@ pricing:
       prompt_per_1m: 0.0241
       completion_per_1m: 0.0965
     thinkingmachines/inkling-2-small:
-      prompt_per_1m: 0.3
-      completion_per_1m: 1.0
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.5
     thinkingmachines/inkling-small:
       prompt_per_1m: 0.45
       completion_per_1m: 1.2
@@ -1177,8 +1180,8 @@ pricing:
       prompt_per_1m: 1.0
       completion_per_1m: 2.625
     upstage/solar-mini-4-5:
-      prompt_per_1m: 0.01
-      completion_per_1m: 0.04
+      prompt_per_1m: 0.03
+      completion_per_1m: 0.12
     upstage/solar-pro-4-contributor:
       prompt_per_1m: 0.09
       completion_per_1m: 0.36
@@ -1912,8 +1915,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 0.9
     z-ai/glm-4.7:
-      prompt_per_1m: 0.6
-      completion_per_1m: 2.2
+      prompt_per_1m: 0.4
+      completion_per_1m: 1.75
     z-ai/glm-4.7-flash:
       prompt_per_1m: 0.0605
       completion_per_1m: 0.4
@@ -1924,8 +1927,8 @@ pricing:
       prompt_per_1m: 1.2
       completion_per_1m: 4.0
     z-ai/glm-5.1:
-      prompt_per_1m: 0.9394
-      completion_per_1m: 2.9524
+      prompt_per_1m: 1.4
+      completion_per_1m: 4.4
     z-ai/glm-5.1:tee:
       prompt_per_1m: 0.94
       completion_per_1m: 2.95
@@ -1981,8 +1984,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     ~deepseek/deepseek-pro-latest:
-      prompt_per_1m: 0.55
-      completion_per_1m: 2.0
+      prompt_per_1m: 0.66
+      completion_per_1m: 1.98
     ~deepseek/deepseek-v4-flash-latest:
       prompt_per_1m: 0.06
       completion_per_1m: 0.18
@@ -2075,7 +2078,6 @@ providers:
   - google/gemma-4-26b-a4b-it:free
   - google/gemma-4-31b-it:free
   - liquid/lfm-3-1.7b:free
-  - meta/muse-ember-1.1:free
   - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   - nvidia/nemotron-3-ultra-550b-a55b:free
   - nvidia/nemotron-3.5-lightning:free
@@ -2208,6 +2210,7 @@ providers:
   - north-mini-code-1.0
   - north-small-translate-1.0
   - parse-v5.0
+  - parse-v5.1
   - rerank-english-v3.0
   - rerank-multilingual-v3.0
   - rerank-v3.5
