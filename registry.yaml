@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-16T13:50:14Z'
+updated_at: '2026-12-17T09:02:03Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -219,8 +219,8 @@ pricing:
       prompt_per_1m: 0.888188
       completion_per_1m: 1.5082
     deepseek/deepseek-v4-pro-0813:
-      prompt_per_1m: 0.66
-      completion_per_1m: 1.98
+      prompt_per_1m: 1.32
+      completion_per_1m: 3.96
     deepseek/deepseek-v4.1-flash:
       prompt_per_1m: 0.05
       completion_per_1m: 0.48
@@ -234,11 +234,11 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     deepseek/deepseek-v4.1-flash-1214:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.6
+      prompt_per_1m: 0.034
+      completion_per_1m: 0.46
     deepseek/deepseek-v4.1-flash-1214:batch:
       prompt_per_1m: 0.05
-      completion_per_1m: 0.2
+      completion_per_1m: 0.15
     deepseek/deepseek-v4.1-flash:batch:
       prompt_per_1m: 0.05
       completion_per_1m: 0.15
@@ -439,8 +439,8 @@ pricing:
       prompt_per_1m: 0.03
       completion_per_1m: 0.15
     juice/juice-1:
-      prompt_per_1m: 4.0
-      completion_per_1m: 22.0
+      prompt_per_1m: 3.2
+      completion_per_1m: 17.6
     kt/midm-k-3.0-pro:
       prompt_per_1m: 0.2
       completion_per_1m: 0.8
@@ -595,7 +595,7 @@ pricing:
       prompt_per_1m: 0.192
       completion_per_1m: 15.9
     moonshotai/kimi-k3.1-pro:
-      prompt_per_1m: 0.21
+      prompt_per_1m: 0.207
       completion_per_1m: 8.1
     moonshotai/kimi-k3.1-pro:batch:
       prompt_per_1m: 0.372
@@ -628,8 +628,8 @@ pricing:
       prompt_per_1m: 0.075
       completion_per_1m: 0.4
     nvidia/nemotron-3-ultra-550b-a55b:
-      prompt_per_1m: 0.5
-      completion_per_1m: 2.2
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
     nvidia/nemotron-3.5-lightning:
       prompt_per_1m: 0.03
       completion_per_1m: 0.15
@@ -982,11 +982,11 @@ pricing:
       prompt_per_1m: 0.12
       completion_per_1m: 0.8
     qwen/qwen3-next-80b-a3b-instruct:
-      prompt_per_1m: 0.09
+      prompt_per_1m: 0.1
       completion_per_1m: 1.1
     qwen/qwen3-vl-235b-a22b-instruct:
-      prompt_per_1m: 0.2
-      completion_per_1m: 0.88
+      prompt_per_1m: 0.21
+      completion_per_1m: 1.9
     qwen/qwen3-vl-30b-a3b-instruct:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
@@ -1006,11 +1006,11 @@ pricing:
       prompt_per_1m: 0.065
       completion_per_1m: 0.75
     qwen/qwen3.5-397b-a17b:
-      prompt_per_1m: 0.6
-      completion_per_1m: 3.6
+      prompt_per_1m: 0.45
+      completion_per_1m: 3.0
     qwen/qwen3.5-9b:
-      prompt_per_1m: 0.074
-      completion_per_1m: 0.108
+      prompt_per_1m: 0.085
+      completion_per_1m: 0.125
     qwen/qwen3.5-flash-02-23:
       prompt_per_1m: 0.065
       completion_per_1m: 0.26
@@ -1062,9 +1062,6 @@ pricing:
     qwen/qwen3.8-flash:
       prompt_per_1m: 0.15
       completion_per_1m: 0.47
-    qwen/qwen3.8-flash-next:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.5
     qwen/qwen3.8-max-0902:
       prompt_per_1m: 2.0
       completion_per_1m: 6.0
@@ -1078,8 +1075,8 @@ pricing:
       prompt_per_1m: 0.15
       completion_per_1m: 0.47
     qwen/qwen4-35b-a3b:
-      prompt_per_1m: 0.024
-      completion_per_1m: 0.144
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.15
     qwen/qwen4-35b-a3b:tee:
       prompt_per_1m: 0.029
       completion_per_1m: 0.175
@@ -1090,8 +1087,8 @@ pricing:
       prompt_per_1m: 0.15
       completion_per_1m: 1.875
     reflection/beam-1.0-501b-a23b:
-      prompt_per_1m: 0.3
-      completion_per_1m: 1.0
+      prompt_per_1m: 0.125
+      completion_per_1m: 0.4
     rekaai/reka-edge:
       prompt_per_1m: 0.1
       completion_per_1m: 0.1
@@ -1189,6 +1186,9 @@ pricing:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
     venice/abliteration-abliterated-model-large-flash:
+      prompt_per_1m: 1.25
+      completion_per_1m: 2.5
+    venice/abliteration-abliterated-model-large-flash-v2:
       prompt_per_1m: 1.25
       completion_per_1m: 2.5
     venice/abliteration-abliterated-model-large-v2:
@@ -1555,8 +1555,8 @@ pricing:
       prompt_per_1m: 0.5
       completion_per_1m: 2.2
     venice/obliteratus-kimi-k3-1-pro:
-      prompt_per_1m: 1.0
-      completion_per_1m: 5.0
+      prompt_per_1m: 2.0
+      completion_per_1m: 10.0
     venice/olafangensan-glm-4.7-flash-heretic:
       prompt_per_1m: 0.07
       completion_per_1m: 0.4
@@ -1978,14 +1978,14 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
     ~deepseek/deepseek-flash-latest:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.6
+      prompt_per_1m: 0.034
+      completion_per_1m: 0.46
     ~deepseek/deepseek-flash-latest:tee:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     ~deepseek/deepseek-pro-latest:
-      prompt_per_1m: 0.66
-      completion_per_1m: 1.98
+      prompt_per_1m: 1.32
+      completion_per_1m: 3.96
     ~deepseek/deepseek-v4-flash-latest:
       prompt_per_1m: 0.06
       completion_per_1m: 0.18
@@ -2013,7 +2013,7 @@ pricing:
       prompt_per_1m: 0.192
       completion_per_1m: 15.9
     ~moonshotai/kimi-pro-latest:
-      prompt_per_1m: 0.21
+      prompt_per_1m: 0.207
       completion_per_1m: 8.1
     ~openai/gpt-astra-latest:
       prompt_per_1m: 8.0
@@ -2466,6 +2466,7 @@ providers:
   - service_tier
   models:
   - abliteration-abliterated-model-large-flash
+  - abliteration-abliterated-model-large-flash-v2
   - abliteration-abliterated-model-large-v2
   - aion-labs-aion-3-0
   - aion-labs-aion-3-0-mini
@@ -2677,6 +2678,9 @@ providers:
   - zai-org-glm-5-2
   model_meta:
     abliteration-abliterated-model-large-flash:
+      private: true
+      uncensored: true
+    abliteration-abliterated-model-large-flash-v2:
       private: true
       uncensored: true
     abliteration-abliterated-model-large-v2:
