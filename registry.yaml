@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-19T08:47:05Z'
+updated_at: '2026-12-20T08:52:34Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -228,8 +228,8 @@ pricing:
       prompt_per_1m: 0.05
       completion_per_1m: 0.48
     deepseek/deepseek-v4.1-flash-1017:
-      prompt_per_1m: 0.1
-      completion_per_1m: 0.4
+      prompt_per_1m: 0.098
+      completion_per_1m: 0.294
     deepseek/deepseek-v4.1-flash-1017:batch:
       prompt_per_1m: 0.035
       completion_per_1m: 0.149
@@ -237,7 +237,7 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     deepseek/deepseek-v4.1-flash-1214:
-      prompt_per_1m: 0.15
+      prompt_per_1m: 0.034
       completion_per_1m: 0.6
     deepseek/deepseek-v4.1-flash-1214:batch:
       prompt_per_1m: 0.05
@@ -409,7 +409,7 @@ pricing:
       completion_per_1m: 0.15
     google/gemma-3-27b-it:
       prompt_per_1m: 0.08
-      completion_per_1m: 0.16
+      completion_per_1m: 0.45
     google/gemma-3-4b-it:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
@@ -600,8 +600,8 @@ pricing:
       prompt_per_1m: 0.1
       completion_per_1m: 0.3
     moonshotai/kimi-k2.5:
-      prompt_per_1m: 0.5
-      completion_per_1m: 2.5
+      prompt_per_1m: 0.6
+      completion_per_1m: 3.0
     moonshotai/kimi-k2.6:
       prompt_per_1m: 0.65
       completion_per_1m: 3.41
@@ -1541,9 +1541,18 @@ pricing:
     venice/minimax-m4:
       prompt_per_1m: 1.0
       completion_per_1m: 3.875
+    venice/mistral-5-flash:
+      prompt_per_1m: 0.084
+      completion_per_1m: 0.24
+    venice/mistral-5-nano:
+      prompt_per_1m: 0.042
+      completion_per_1m: 0.12
     venice/mistral-small-3-2-24b-instruct:
       prompt_per_1m: 0.075
       completion_per_1m: 0.2
+    venice/muse-glimmer-1-5:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
     venice/muse-image:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -1999,7 +2008,7 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
     ~deepseek/deepseek-flash-latest:
-      prompt_per_1m: 0.15
+      prompt_per_1m: 0.034
       completion_per_1m: 0.6
     ~deepseek/deepseek-flash-latest:tee:
       prompt_per_1m: 0.55
@@ -2596,7 +2605,10 @@ providers:
   - minimax-m3-1-flash
   - minimax-m3-preview
   - minimax-m4
+  - mistral-5-flash
+  - mistral-5-nano
   - mistral-small-3-2-24b-instruct
+  - muse-glimmer-1-5
   - muse-image
   - muse-image-2
   - muse-spark-open
@@ -2807,6 +2819,8 @@ providers:
     minimax-m3-preview:
       private: true
     mistral-small-3-2-24b-instruct:
+      private: true
+    muse-glimmer-1-5:
       private: true
     muse-spark-open:
       private: true
