@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-23T09:21:36Z'
+updated_at: '2026-12-24T09:37:49Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -30,8 +30,8 @@ pricing:
       prompt_per_1m: 1.0
       completion_per_1m: 3.0
     amazon/ergo-1.0:batch:
-      prompt_per_1m: 0.448
-      completion_per_1m: 1.357
+      prompt_per_1m: 0.485
+      completion_per_1m: 1.466
     amazon/ergo-1.0:tee:
       prompt_per_1m: 0.85
       completion_per_1m: 2.65
@@ -231,8 +231,8 @@ pricing:
       prompt_per_1m: 0.2156
       completion_per_1m: 0.6468
     deepseek/deepseek-v4-pro:
-      prompt_per_1m: 0.888188
-      completion_per_1m: 1.5082
+      prompt_per_1m: 0.89
+      completion_per_1m: 1.5016
     deepseek/deepseek-v4-pro-0813:
       prompt_per_1m: 1.32
       completion_per_1m: 3.96
@@ -246,17 +246,17 @@ pricing:
       prompt_per_1m: 0.035
       completion_per_1m: 0.149
     deepseek/deepseek-v4.1-flash-1017:tee:
-      prompt_per_1m: 0.3
-      completion_per_1m: 1.2
+      prompt_per_1m: 0.21
+      completion_per_1m: 1.1
     deepseek/deepseek-v4.1-flash-1214:
-      prompt_per_1m: 0.019
-      completion_per_1m: 0.13
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.1
     deepseek/deepseek-v4.1-flash-1214:batch:
-      prompt_per_1m: 0.032
-      completion_per_1m: 0.122
+      prompt_per_1m: 0.035
+      completion_per_1m: 0.133
     deepseek/deepseek-v4.1-flash-1214:tee:
-      prompt_per_1m: 0.55
-      completion_per_1m: 1.4
+      prompt_per_1m: 0.21
+      completion_per_1m: 1.1
     deepseek/deepseek-v4.1-flash:batch:
       prompt_per_1m: 0.05
       completion_per_1m: 0.15
@@ -465,8 +465,8 @@ pricing:
       prompt_per_1m: 0.03
       completion_per_1m: 0.15
     juice/juice-1:
-      prompt_per_1m: 3.2
-      completion_per_1m: 17.6
+      prompt_per_1m: 4.0
+      completion_per_1m: 22.0
     kt/midm-k-3.0-pro:
       prompt_per_1m: 0.2
       completion_per_1m: 0.8
@@ -480,8 +480,8 @@ pricing:
       prompt_per_1m: 0.72
       completion_per_1m: 0.72
     meta-llama/llama-3.1-8b-instruct:
-      prompt_per_1m: 0.05
-      completion_per_1m: 0.08
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.04
     meta-llama/llama-3.2-3b-instruct:
       prompt_per_1m: 0.05
       completion_per_1m: 0.33
@@ -1038,7 +1038,7 @@ pricing:
       prompt_per_1m: 0.225
       completion_per_1m: 1.88
     qwen/qwen3.5-35b-a3b:
-      prompt_per_1m: 0.15
+      prompt_per_1m: 0.14
       completion_per_1m: 1.0
     qwen/qwen3.5-397b-a17b:
       prompt_per_1m: 0.45
@@ -1163,6 +1163,9 @@ pricing:
     scaledown/summarize:
       prompt_per_1m: 0.04
       completion_per_1m: 0.0
+    scaledown/toolcall-fast:
+      prompt_per_1m: 0.04
+      completion_per_1m: 0.0
     stepfun/step-3.7-flash:
       prompt_per_1m: 0.2
       completion_per_1m: 1.15
@@ -1185,8 +1188,11 @@ pricing:
       prompt_per_1m: 0.417
       completion_per_1m: 1.2505
     tencent/hy4-flash:
-      prompt_per_1m: 0.07
-      completion_per_1m: 0.281
+      prompt_per_1m: 0.035
+      completion_per_1m: 0.1405
+    tencent/hy4.1-flash:
+      prompt_per_1m: 0.035
+      completion_per_1m: 0.1405
     thedrummer/cydonia-24b-v4.1:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
@@ -1200,8 +1206,8 @@ pricing:
       prompt_per_1m: 1.2
       completion_per_1m: 5.0
     thinkingmachines/inkling-2-mini:
-      prompt_per_1m: 0.06
-      completion_per_1m: 0.24
+      prompt_per_1m: 0.02475
+      completion_per_1m: 0.099
     thinkingmachines/inkling-2-mini:tee:
       prompt_per_1m: 0.06
       completion_per_1m: 0.24
@@ -1253,6 +1259,9 @@ pricing:
     venice/amazon-ergo-1-0:
       prompt_per_1m: 1.0
       completion_per_1m: 3.0
+    venice/arlen-1:
+      prompt_per_1m: 1.875
+      completion_per_1m: 6.25
     venice/chroma:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -1901,6 +1910,9 @@ pricing:
     venice/z-ai-glm-5-3-flash:
       prompt_per_1m: 0.15
       completion_per_1m: 0.5
+    venice/z-ai-glm-5-4:
+      prompt_per_1m: 1.4
+      completion_per_1m: 4.4
     venice/z-ai-glm-5v-turbo:
       prompt_per_1m: 1.5
       completion_per_1m: 5.0
@@ -2032,11 +2044,11 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
     ~deepseek/deepseek-flash-latest:
-      prompt_per_1m: 0.019
-      completion_per_1m: 0.13
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.1
     ~deepseek/deepseek-flash-latest:tee:
-      prompt_per_1m: 0.55
-      completion_per_1m: 1.4
+      prompt_per_1m: 0.21
+      completion_per_1m: 1.1
     ~deepseek/deepseek-pro-latest:
       prompt_per_1m: 1.32
       completion_per_1m: 3.96
@@ -2541,6 +2553,7 @@ providers:
   - aion-labs-aion-3-5
   - aion-labs-aion-3-5-mini
   - amazon-ergo-1-0
+  - arlen-1
   - chroma
   - claude-fable-5
   - claude-fable-5-1
@@ -2744,6 +2757,7 @@ providers:
   - xiaomi-mimo-v2-6-flash
   - z-ai-glm-5-3
   - z-ai-glm-5-3-flash
+  - z-ai-glm-5-4
   - z-ai-glm-5v-turbo
   - z-image-turbo
   - zai-org-glm-4.6
@@ -2760,6 +2774,8 @@ providers:
       private: true
       uncensored: true
     amazon-ergo-1-0:
+      private: true
+    arlen-1:
       private: true
     chroma:
       private: true
@@ -2933,6 +2949,8 @@ providers:
     z-ai-glm-5-3:
       private: true
     z-ai-glm-5-3-flash:
+      private: true
+    z-ai-glm-5-4:
       private: true
     z-image-turbo:
       private: true
