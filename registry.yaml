@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-25T09:40:45Z'
+updated_at: '2026-12-26T09:14:40Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -237,11 +237,11 @@ pricing:
       prompt_per_1m: 1.32
       completion_per_1m: 3.96
     deepseek/deepseek-v4.1-flash:
-      prompt_per_1m: 0.13
-      completion_per_1m: 0.59
+      prompt_per_1m: 0.05
+      completion_per_1m: 0.24
     deepseek/deepseek-v4.1-flash-1017:
-      prompt_per_1m: 0.098
-      completion_per_1m: 0.294
+      prompt_per_1m: 0.045
+      completion_per_1m: 0.25
     deepseek/deepseek-v4.1-flash-1017:batch:
       prompt_per_1m: 0.035
       completion_per_1m: 0.149
@@ -249,11 +249,11 @@ pricing:
       prompt_per_1m: 0.21
       completion_per_1m: 1.1
     deepseek/deepseek-v4.1-flash-1214:
-      prompt_per_1m: 0.013
-      completion_per_1m: 0.21
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.1
     deepseek/deepseek-v4.1-flash-1214:batch:
-      prompt_per_1m: 0.027
-      completion_per_1m: 0.159
+      prompt_per_1m: 0.026
+      completion_per_1m: 0.151
     deepseek/deepseek-v4.1-flash-1214:tee:
       prompt_per_1m: 0.21
       completion_per_1m: 1.1
@@ -429,14 +429,14 @@ pricing:
       prompt_per_1m: 0.05
       completion_per_1m: 0.1
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.075
-      completion_per_1m: 0.225
+      prompt_per_1m: 0.05625
+      completion_per_1m: 0.16875
     google/gemma-4-26b-a4b-it:tee:
       prompt_per_1m: 0.032
       completion_per_1m: 0.117
     google/gemma-4-31b-it:
       prompt_per_1m: 0.069
-      completion_per_1m: 0.115
+      completion_per_1m: 0.116
     google/gemma-4-31b-it:tee:
       prompt_per_1m: 0.096
       completion_per_1m: 0.296
@@ -632,6 +632,9 @@ pricing:
     moonshotai/kimi-k3.1-pro:tee:
       prompt_per_1m: 4.0
       completion_per_1m: 20.0
+    moonshotai/kimi-k3.2-flash:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
     moonshotai/kimi-k3:batch:
       prompt_per_1m: 2.28
       completion_per_1m: 11.4
@@ -1041,8 +1044,8 @@ pricing:
       prompt_per_1m: 0.14
       completion_per_1m: 1.0
     qwen/qwen3.5-397b-a17b:
-      prompt_per_1m: 0.45
-      completion_per_1m: 3.0
+      prompt_per_1m: 0.5
+      completion_per_1m: 3.6
     qwen/qwen3.5-9b:
       prompt_per_1m: 0.085
       completion_per_1m: 0.125
@@ -1193,6 +1196,9 @@ pricing:
     tencent/hy4.1-flash:
       prompt_per_1m: 0.035
       completion_per_1m: 0.1405
+    tencent/hy4.1-flash:tee:
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
     thedrummer/cydonia-24b-v4.1:
       prompt_per_1m: 0.3
       completion_per_1m: 0.5
@@ -1501,6 +1507,9 @@ pricing:
     venice/kimi-k3-1-pro-highspeed:
       prompt_per_1m: 5.0
       completion_per_1m: 25.0
+    venice/kimi-k3-2-flash:
+      prompt_per_1m: 0.3
+      completion_per_1m: 1.2
     venice/kimi-k3-fast-api:
       prompt_per_1m: 4.5
       completion_per_1m: 22.5
@@ -2041,8 +2050,8 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
     ~deepseek/deepseek-flash-latest:
-      prompt_per_1m: 0.013
-      completion_per_1m: 0.21
+      prompt_per_1m: 0.02
+      completion_per_1m: 0.1
     ~deepseek/deepseek-flash-latest:tee:
       prompt_per_1m: 0.21
       completion_per_1m: 1.1
@@ -2628,6 +2637,7 @@ providers:
   - kimi-k3
   - kimi-k3-1-pro
   - kimi-k3-1-pro-highspeed
+  - kimi-k3-2-flash
   - kimi-k3-fast-api
   - kling-v4-text-to-image
   - krea-2-turbo
