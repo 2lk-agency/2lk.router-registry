@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2026-12-28T10:36:51Z'
+updated_at: '2026-12-29T10:14:27Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -89,9 +89,6 @@ pricing:
     anthropic/claude-opus-4.1:
       prompt_per_1m: 15.0
       completion_per_1m: 75.0
-    anthropic/claude-opus-4.1:batch:
-      prompt_per_1m: 7.5
-      completion_per_1m: 37.5
     anthropic/claude-opus-4.5:
       prompt_per_1m: 5.0
       completion_per_1m: 25.0
@@ -180,8 +177,8 @@ pricing:
       prompt_per_1m: 0.1
       completion_per_1m: 0.2
     cognitivecomputations/dolphin-mistral-24b-venice-edition:
-      prompt_per_1m: 0.2
-      completion_per_1m: 0.9
+      prompt_per_1m: 0.1
+      completion_per_1m: 0.45
     cohere/command-a:
       prompt_per_1m: 2.5
       completion_per_1m: 10.0
@@ -252,10 +249,10 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.2
     deepseek/deepseek-v4.1-flash-1214:
-      prompt_per_1m: 0.02
-      completion_per_1m: 0.1
+      prompt_per_1m: 0.015
+      completion_per_1m: 0.06
     deepseek/deepseek-v4.1-flash-1214:batch:
-      prompt_per_1m: 0.023
+      prompt_per_1m: 0.038
       completion_per_1m: 0.135
     deepseek/deepseek-v4.1-flash-1214:tee:
       prompt_per_1m: 0.21
@@ -275,10 +272,6 @@ pricing:
     google/gemini-2.5-flash-lite:
       prompt_per_1m: 0.1
       completion_per_1m: 0.4
-    google/gemini-2.5-pro-preview:
-      prompt_per_1m: 1.25
-      completion_per_1m: 10.0
-      per_image_usd: 1.0e-06
     google/gemini-3-flash-preview:
       prompt_per_1m: 0.5
       completion_per_1m: 3.0
@@ -289,14 +282,7 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 12.0
       per_image_usd: 2.0e-06
-    google/gemini-3-pro-image-preview:
-      prompt_per_1m: 2.0
-      completion_per_1m: 12.0
-      per_image_usd: 2.0e-06
     google/gemini-3.1-flash-image:
-      prompt_per_1m: 0.5
-      completion_per_1m: 3.0
-    google/gemini-3.1-flash-image-preview:
       prompt_per_1m: 0.5
       completion_per_1m: 3.0
     google/gemini-3.1-flash-lite:
@@ -308,9 +294,6 @@ pricing:
     google/gemini-3.1-flash-lite-image:batch:
       prompt_per_1m: 0.125
       completion_per_1m: 0.75
-    google/gemini-3.1-flash-lite-preview:
-      prompt_per_1m: 0.25
-      completion_per_1m: 1.5
     google/gemini-3.1-flash-lite:batch:
       prompt_per_1m: 0.125
       completion_per_1m: 0.75
@@ -438,8 +421,8 @@ pricing:
       prompt_per_1m: 0.032
       completion_per_1m: 0.117
     google/gemma-4-31b-it:
-      prompt_per_1m: 0.085
-      completion_per_1m: 0.142
+      prompt_per_1m: 0.083
+      completion_per_1m: 0.139
     google/gemma-4-31b-it:tee:
       prompt_per_1m: 0.095
       completion_per_1m: 0.29
@@ -507,7 +490,7 @@ pricing:
       prompt_per_1m: 0.07
       completion_per_1m: 0.35
     meta/muse-glimmer-1.5:
-      prompt_per_1m: 0.29
+      prompt_per_1m: 0.3
       completion_per_1m: 1.2
     meta/muse-glimmer-1.5:tee:
       prompt_per_1m: 0.3
@@ -1005,8 +988,8 @@ pricing:
       prompt_per_1m: 0.12
       completion_per_1m: 0.24
     qwen/qwen3-235b-a22b-2507:
-      prompt_per_1m: 0.14
-      completion_per_1m: 0.8
+      prompt_per_1m: 0.09
+      completion_per_1m: 0.55
     qwen/qwen3-30b-a3b:
       prompt_per_1m: 0.12
       completion_per_1m: 0.5
@@ -1023,8 +1006,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.0
     qwen/qwen3-coder-30b-a3b-instruct:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.6
+      prompt_per_1m: 0.07
+      completion_per_1m: 0.28
     qwen/qwen3-coder-flash:
       prompt_per_1m: 0.195
       completion_per_1m: 0.975
@@ -1236,8 +1219,8 @@ pricing:
       prompt_per_1m: 0.06
       completion_per_1m: 0.24
     thinkingmachines/inkling-2-small:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.5
+      prompt_per_1m: 0.19
+      completion_per_1m: 1.5
     thinkingmachines/inkling-2-small:tee:
       prompt_per_1m: 0.3
       completion_per_1m: 1.0
@@ -1257,32 +1240,32 @@ pricing:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
     venice/abliteration-abliterated-model-large-flash:
-      prompt_per_1m: 1.25
-      completion_per_1m: 2.5
+      prompt_per_1m: 0.625
+      completion_per_1m: 1.25
     venice/abliteration-abliterated-model-large-flash-v2:
-      prompt_per_1m: 1.25
-      completion_per_1m: 2.5
+      prompt_per_1m: 0.625
+      completion_per_1m: 1.25
     venice/abliteration-abliterated-model-large-v2:
-      prompt_per_1m: 3.0
-      completion_per_1m: 5.0
+      prompt_per_1m: 1.5
+      completion_per_1m: 2.5
     venice/aion-labs-aion-3-0:
-      prompt_per_1m: 3.75
-      completion_per_1m: 7.5
+      prompt_per_1m: 1.875
+      completion_per_1m: 3.75
     venice/aion-labs-aion-3-0-mini:
-      prompt_per_1m: 0.875
-      completion_per_1m: 1.75
+      prompt_per_1m: 0.4375
+      completion_per_1m: 0.875
     venice/aion-labs-aion-3-5:
-      prompt_per_1m: 3.75
-      completion_per_1m: 7.5
+      prompt_per_1m: 1.875
+      completion_per_1m: 3.75
     venice/aion-labs-aion-3-5-mini:
-      prompt_per_1m: 0.875
-      completion_per_1m: 1.75
+      prompt_per_1m: 0.4375
+      completion_per_1m: 0.875
     venice/amazon-ergo-1-0:
       prompt_per_1m: 1.0
       completion_per_1m: 3.0
     venice/arlen-1:
-      prompt_per_1m: 3.75
-      completion_per_1m: 12.5
+      prompt_per_1m: 1.875
+      completion_per_1m: 6.25
     venice/chroma:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -1341,24 +1324,21 @@ pricing:
     venice/deepseek-v3.2:
       prompt_per_1m: 0.26
       completion_per_1m: 0.38
-    venice/deepseek-v4-1-flash-1017:
-      prompt_per_1m: 0.22
-      completion_per_1m: 0.89
     venice/deepseek-v4-1-flash-1017-ultrafast:
       prompt_per_1m: 1.5
       completion_per_1m: 6.0
     venice/deepseek-v4-1-flash-1017-uncensored:
-      prompt_per_1m: 0.33
-      completion_per_1m: 1.32
+      prompt_per_1m: 0.165
+      completion_per_1m: 0.66
     venice/deepseek-v4-1-flash-1214:
       prompt_per_1m: 0.15
       completion_per_1m: 0.6
     venice/deepseek-v4-1-flash-1214-unrestricted:
-      prompt_per_1m: 0.15
-      completion_per_1m: 0.6
+      prompt_per_1m: 0.075
+      completion_per_1m: 0.3
     venice/deepseek-v4-1-flash-uncensored:
-      prompt_per_1m: 0.33
-      completion_per_1m: 1.32
+      prompt_per_1m: 0.165
+      completion_per_1m: 0.66
     venice/deepseek-v4-flash:
       prompt_per_1m: 0.138
       completion_per_1m: 0.275
@@ -1431,8 +1411,8 @@ pricing:
       prompt_per_1m: 1.875
       completion_per_1m: 9.375
     venice/glm-5-3-flash-uncensored:
-      prompt_per_1m: 0.165
-      completion_per_1m: 0.55
+      prompt_per_1m: 0.0825
+      completion_per_1m: 0.275
     venice/google-gemma-3-27b-it:
       prompt_per_1m: 0.12
       completion_per_1m: 0.2
@@ -1493,8 +1473,8 @@ pricing:
       completion_per_1m: 0.0
       per_image_usd: 0.09
     venice/hy4:
-      prompt_per_1m: 1.0425
-      completion_per_1m: 3.12625
+      prompt_per_1m: 0.834
+      completion_per_1m: 2.501
     venice/ideogram-v4:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -1554,14 +1534,6 @@ pricing:
     venice/llama-3.3-70b:
       prompt_per_1m: 0.7
       completion_per_1m: 2.8
-    venice/luma-uni-1:
-      prompt_per_1m: 0.0
-      completion_per_1m: 0.0
-      per_image_usd: 0.05
-    venice/luma-uni-1-max:
-      prompt_per_1m: 0.0
-      completion_per_1m: 0.0
-      per_image_usd: 0.12
     venice/lustify-sdxl:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -1648,11 +1620,11 @@ pricing:
       prompt_per_1m: 0.2
       completion_per_1m: 0.5
     venice/obliteratus-kimi-k3-1-pro:
-      prompt_per_1m: 2.0
-      completion_per_1m: 10.0
+      prompt_per_1m: 1.0
+      completion_per_1m: 5.0
     venice/olafangensan-glm-4.7-flash-heretic:
-      prompt_per_1m: 0.07
-      completion_per_1m: 0.4
+      prompt_per_1m: 0.035
+      completion_per_1m: 0.2
     venice/openai-gpt-4o-2024-11-20:
       prompt_per_1m: 2.5
       completion_per_1m: 10.0
@@ -1738,8 +1710,8 @@ pricing:
       prompt_per_1m: 0.07
       completion_per_1m: 0.3
     venice/qwen-3-6-plus:
-      prompt_per_1m: 0.625
-      completion_per_1m: 3.75
+      prompt_per_1m: 0.3125
+      completion_per_1m: 1.875
     venice/qwen-3-7-max:
       prompt_per_1m: 2.7
       completion_per_1m: 8.05
@@ -1750,8 +1722,8 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 6.0
     venice/qwen-3-8-27b:
-      prompt_per_1m: 0.45
-      completion_per_1m: 3.2
+      prompt_per_1m: 0.225
+      completion_per_1m: 1.6
     venice/qwen-3-8-flash:
       prompt_per_1m: 0.14
       completion_per_1m: 0.49
@@ -1905,11 +1877,11 @@ pricing:
       completion_per_1m: 0.0
       per_image_usd: 0.01
     venice/venice-uncensored-1-2:
-      prompt_per_1m: 0.2
-      completion_per_1m: 0.9
+      prompt_per_1m: 0.1
+      completion_per_1m: 0.45
     venice/venice-uncensored-role-play:
-      prompt_per_1m: 0.5
-      completion_per_1m: 2.0
+      prompt_per_1m: 0.25
+      completion_per_1m: 1.0
     venice/wai-illustrious:
       prompt_per_1m: 0.0
       completion_per_1m: 0.0
@@ -2065,8 +2037,8 @@ pricing:
       prompt_per_1m: 2.0
       completion_per_1m: 10.0
     ~deepseek/deepseek-flash-latest:
-      prompt_per_1m: 0.02
-      completion_per_1m: 0.1
+      prompt_per_1m: 0.015
+      completion_per_1m: 0.06
     ~deepseek/deepseek-flash-latest:tee:
       prompt_per_1m: 0.21
       completion_per_1m: 1.1
@@ -2337,7 +2309,6 @@ providers:
   - 059de3ad-d350-4cb6-8b31-e4f34847d10a
   - 06455e78-19f7-487b-93cd-c05a3dd07813
   - 188a4e1e-253e-46d0-9616-0bf8c149763f
-  - 215ee9cf-aaa0-48bd-a084-00da8da2fbeb
   - 22338608-b54d-4f04-884e-ab06f3dbbf3e
   - 2b2b6dfb-2cd0-433f-802c-533d40508d9b
   - 2cbc033b-ded8-4e02-bbb2-47cf05d5cfe5
@@ -2591,7 +2562,6 @@ providers:
   - claude-sonnet-5-5
   - claude-sonnet-5-6
   - deepseek-v3.2
-  - deepseek-v4-1-flash-1017
   - deepseek-v4-1-flash-1017-ultrafast
   - deepseek-v4-1-flash-1017-uncensored
   - deepseek-v4-1-flash-1214
@@ -2657,8 +2627,6 @@ providers:
   - krea-v2-medium
   - llama-3.2-3b
   - llama-3.3-70b
-  - luma-uni-1
-  - luma-uni-1-max
   - lustify-sdxl
   - lustify-v7
   - lustify-v8
@@ -2798,8 +2766,6 @@ providers:
     chroma:
       private: true
     deepseek-v3.2:
-      private: true
-    deepseek-v4-1-flash-1017:
       private: true
     deepseek-v4-1-flash-1017-ultrafast:
       private: true
