@@ -2,7 +2,7 @@
 # Trigger manually via `2lk-router -sync-registry` or Web Dashboard -> Sync Registry.
 schema_version: 1
 source: https://github.com/2lk-agency/2lk.router-registry
-updated_at: '2027-01-01T10:28:06Z'
+updated_at: '2027-01-02T09:44:44Z'
 pricing:
   default:
     prompt_per_1m: 0.5
@@ -418,8 +418,8 @@ pricing:
       prompt_per_1m: 0.04
       completion_per_1m: 0.05
     google/gemma-4-26b-a4b-it:
-      prompt_per_1m: 0.0455
-      completion_per_1m: 0.221
+      prompt_per_1m: 0.032878
+      completion_per_1m: 0.120553
     google/gemma-4-26b-a4b-it:tee:
       prompt_per_1m: 0.032
       completion_per_1m: 0.117
@@ -469,8 +469,8 @@ pricing:
       prompt_per_1m: 0.72
       completion_per_1m: 0.72
     meta-llama/llama-3.1-8b-instruct:
-      prompt_per_1m: 0.02
-      completion_per_1m: 0.04
+      prompt_per_1m: 0.05
+      completion_per_1m: 0.08
     meta-llama/llama-3.2-3b-instruct:
       prompt_per_1m: 0.05
       completion_per_1m: 0.33
@@ -550,11 +550,11 @@ pricing:
       prompt_per_1m: 0.075
       completion_per_1m: 0.075
     mistralai/mistral-5-flash:
+      prompt_per_1m: 0.168
+      completion_per_1m: 0.48
+    mistralai/mistral-5-nano:
       prompt_per_1m: 0.084
       completion_per_1m: 0.24
-    mistralai/mistral-5-nano:
-      prompt_per_1m: 0.042
-      completion_per_1m: 0.12
     mistralai/mistral-large-2512:
       prompt_per_1m: 0.5
       completion_per_1m: 1.5
@@ -1000,8 +1000,8 @@ pricing:
       prompt_per_1m: 0.3
       completion_per_1m: 1.0
     qwen/qwen3-coder-30b-a3b-instruct:
-      prompt_per_1m: 0.07
-      completion_per_1m: 0.28
+      prompt_per_1m: 0.15
+      completion_per_1m: 0.6
     qwen/qwen3-coder-flash:
       prompt_per_1m: 0.195
       completion_per_1m: 0.975
@@ -1140,6 +1140,9 @@ pricing:
     ricursiveai/ripple-65b-preview:
       prompt_per_1m: 0.2
       completion_per_1m: 0.6
+    river/river-1-base:
+      prompt_per_1m: 0.5
+      completion_per_1m: 2.5
     sakana/fugu-max:
       prompt_per_1m: 2.0
       completion_per_1m: 6.0
@@ -1227,6 +1230,9 @@ pricing:
     upstage/solar-mini-4-5:
       prompt_per_1m: 0.03
       completion_per_1m: 0.12
+    upstage/solar-mini4:
+      prompt_per_1m: 0.05
+      completion_per_1m: 0.2
     upstage/solar-pro-4-contributor:
       prompt_per_1m: 0.09
       completion_per_1m: 0.36
@@ -1981,8 +1987,8 @@ pricing:
       prompt_per_1m: 0.6
       completion_per_1m: 1.92
     z-ai/glm-5.1:
-      prompt_per_1m: 1.95
-      completion_per_1m: 6.2
+      prompt_per_1m: 1.19
+      completion_per_1m: 3.74
     z-ai/glm-5.1:tee:
       prompt_per_1m: 1.95
       completion_per_1m: 6.2
